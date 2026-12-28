@@ -161,7 +161,7 @@ export async function runTriagePipeline({
     meta: {
       generated_at: clock().toISOString(),
       model: entries[0]?.model ?? "unknown",
-      prompt_version: "v2-hybrid-checklist",
+      prompt_version: "v3-hybrid-checklist",
       total_tickets: records.length,
       total_input_tokens: entries.reduce((n, r) => n + r.usage.inputTokens, 0),
       total_output_tokens: entries.reduce(
