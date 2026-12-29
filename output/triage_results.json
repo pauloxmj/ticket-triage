@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T18:58:23.109Z",
+    "generated_at": "2026-12-29T03:58:52.666Z",
     "model": "gemini-3.5-flash-lite",
-    "prompt_version": "v3-hybrid-checklist",
+    "prompt_version": "v5-hybrid-checklist",
     "total_tickets": 200,
-    "total_input_tokens": 343981,
-    "total_output_tokens": 24557,
+    "total_input_tokens": 367786,
+    "total_output_tokens": 25247,
     "total_cost_usd": 0,
     "bug_summary": {
       "count": 31,
@@ -47,8 +47,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back when the supplier removes the product or it goes out of stock without a restock date. Please replace the supplier using Product > Change supplier or hide the product.",
-      "internalNote": "Customer reported silicone baking set with 0 stock and unavailable. Account data shows supplier_removed error."
+      "draftReply": "We see that your silicone baking set shows 0 stock because the supplier listing was removed or is out of stock. AutoDS cannot bring the listing back, so you can either replace the supplier by going to Product > Change supplier or hide the product.",
+      "internalNote": "The product shows 0 stock due to supplier removal; advised the customer to change the supplier or hide the listing via Product > Change supplier."
     },
     {
       "ticket_id": "T022",
@@ -76,8 +76,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back because the supplier listing was removed or is out of stock with no date. Please replace the supplier via Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
-      "internalNote": "Customer reported out of stock dog harness. Account data shows Product unavailable at source error for 1 product with 8 variants while store is connected and under plan limit. Advised changing supplier or hiding product."
+      "draftReply": "We see that your dog harness is showing out of stock because the supplier listing was removed or is out of stock at the source. AutoDS cannot bring the listing back, so you will need to replace the supplier by going to Product > Change supplier or hide the product from your store.",
+      "internalNote": "Customer reported out of stock dog harness; account data confirms supplier unavailable at source."
     },
     {
       "ticket_id": "T023",
@@ -105,8 +105,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello, I am routing your request to the Billing team regarding your charge and refund question.",
-      "internalNote": "Routing billing ticket regarding subscription cancellation charge and refund."
+      "draftReply": "I am routing your request to the Billing team regarding the charge after your trial cancellation.",
+      "internalNote": "Customer is asking about a charge after trial cancellation. Routing to Billing per instructions."
     },
     {
       "ticket_id": "T025",
@@ -134,8 +134,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back or contact the supplier. Please replace the supplier using Product > Change supplier or hide the product.",
-      "internalNote": "Customer asked to contact Walmart about a removed product. Instructed to change supplier or hide the product."
+      "draftReply": "We cannot contact suppliers to bring listings back, as AutoDS cannot force a supplier to relist a product or restore availability. You will need to replace the supplier via Product > Change supplier or hide the product so that stock remains at zero and prevents unfulfillable orders.",
+      "internalNote": "Customer asked if we can contact Walmart to relist a product. Account shows supplier_removed error."
     },
     {
       "ticket_id": "T026",
@@ -163,8 +163,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "I am routing your ticket to the Billing team regarding your plan price this month.",
-      "internalNote": "Customer asking about plan pricing. Routed to billing team."
+      "draftReply": "Routing your ticket to the Billing team regarding the question about your plan price.",
+      "internalNote": "Customer is asking a billing question about plan price. Routing to Billing team."
     },
     {
       "ticket_id": "T027",
@@ -192,8 +192,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We cannot bring the listing back, as it is unavailable at the source. Please replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Customer asked to restore a product removed by the supplier. Advised on supplier replacement and hiding the product."
+      "draftReply": "AutoDS cannot bring the listing back since it is unavailable at the source. You can replace the supplier by going to Product > Change supplier or hide the product.",
+      "internalNote": "The customer is asking to restore an unavailable supplier product. Advised on replacing the supplier or hiding the product per the guide."
     },
     {
       "ticket_id": "T028",
@@ -223,8 +223,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "For your prices and stock updating, you currently have 1026 products in monitoring while your plan limit is 1000. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan. Regarding the item showing unavailable at the supplier, AutoDS cannot bring the listing back since the supplier removed or out-of-stocked it. Please replace the supplier via Product > Change supplier or hide the product so nobody orders an unfulfillable item.",
-      "internalNote": "Customer hit plan limit (1026/1000) affecting price/stock updates and has a supplier unavailable error for a product."
+      "draftReply": "Hello. Regarding your monitored items, your account has 1026 products in monitoring against a plan limit of 1000, which has paused price and stock updates for your newest products; you can either remove products to get under the limit or upgrade your plan from Settings > Plan. Regarding the item showing as unavailable at the supplier, AutoDS cannot bring the listing back, so please replace the supplier via Product > Change supplier or hide the product, as stock stays at 0 to prevent unfulfillable orders.",
+      "internalNote": "Customer has two issues: plan limit exceeded (1026/1000) and a supplier removed error on an item."
     },
     {
       "ticket_id": "T029",
@@ -252,8 +252,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import failed because this makeup brush set has 300 variants, which exceeds the maximum limit of 100 variants per product. To fix this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Product import failed due to variant limit (300 variants present, max is 100). Advised the customer to split the product into multiple listings of at most 100 variants each."
+      "draftReply": "You asked about the variant limit. Your product has 300 variants, which is above the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before importing.",
+      "internalNote": "Customer asked about importing a makeup brush set. Account data shows 300 variants, exceeding the 100 variant limit. Advised splitting the product."
     },
     {
       "ticket_id": "T030",
@@ -283,8 +283,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back when a supplier removes a product. Please replace the supplier using Product > Change supplier or hide the product; stock stays at 0 so nobody can order something that cannot be fulfilled. Regarding your monitoring, you currently have 268 products in monitoring, which exceeds your plan limit of 200. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported two issues: supplier removed product (unavailable at source) and monitoring paused due to plan limit (268 of 200 products). Addressed both per guide."
+      "draftReply": "We see that your monitoring usage of 268 products has exceeded your current plan limit of 200 products, which has paused updates for your newest items. You can upgrade your plan or remove products from monitoring to get under the limit by going to Settings > Plan. Regarding the item showing as unavailable at the supplier, AutoDS cannot bring the listing back once the supplier removes it. Please use Product > Change supplier to replace the supplier or hide the product so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Customer reported stopped updates and unavailable product. Account data shows both plan limit exceeded (268/200) and supplier_removed error."
     },
     {
       "ticket_id": "T031",
@@ -312,8 +312,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected due to modified permissions on eBay. Guided customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "It looks like your store connection was interrupted. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour.",
+      "internalNote": "Store is disconnected due to permission changes on eBay. Advised customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T032",
@@ -341,8 +341,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the supplier listing for your throw pillow covers was removed or is out of stock with no date. AutoDS cannot bring the listing back, so you will need to replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Product unavailable at source for Walmart throw pillow covers; instructed customer to change supplier or hide product."
+      "draftReply": "We see that your throw pillow covers show stock at zero because the supplier listing was removed or is out of stock. AutoDS cannot bring the listing back. You can replace the supplier by going to Product > Change supplier or hide the product.",
+      "internalNote": "Customer reported out of stock throw pillow covers. Account data confirms supplier removed the product (Walmart)."
     },
     {
       "ticket_id": "T033",
@@ -370,8 +370,8 @@
       "reconnectAttemptsExhausted": true,
       "isVague": false,
       "language": "en",
-      "draftReply": "I see that you have already tried reconnecting twice. I am escalating your ticket to a human agent to investigate this connection issue further.",
-      "internalNote": "Customer reconnected twice and store remains disconnected. Escalating to human agent as per guide."
+      "draftReply": "I understand you have already reconnected your store twice and it is still disconnected. I am escalating your case to a human agent right now to check what is preventing the connection from staying active, and someone will follow up with you shortly.",
+      "internalNote": "Customer reconnected twice and store remains disconnected. Escalating to human agent as per protocol."
     },
     {
       "ticket_id": "T034",
@@ -399,8 +399,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected after Shopify password change. Advised customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour.",
+      "internalNote": "Store disconnected after password change. Guided customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T035",
@@ -428,8 +428,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store connection has been lost, which is why your products stopped updating. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "To fix this, please reconnect your store from Settings > Stores > Reconnect. Please be assured that nothing is lost and syncing restarts within an hour.",
+      "internalNote": "Store disconnected signal detected; advised customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T038",
@@ -457,8 +457,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is paused because you currently have 700 products in monitoring, which exceeds your plan limit of 500. To resume price and stock updates for your newest items, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price updates stopped for newer products. Account data shows 700 products in monitoring against a 500 plan limit (plan_limit signal). Advised customer to remove products or upgrade via Settings > Plan."
+      "draftReply": "We noticed that your monitored products count has reached 700, which is above your current plan limit of 500. Because of this, price and stock monitoring has paused for your newest items. To resolve this, you can either remove some products from monitoring to stay within your limit or upgrade your plan directly from Settings > Plan.",
+      "internalNote": "Plan limit reached (700 monitored vs 500 plan limit). Advised customer to remove products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T039",
@@ -486,8 +486,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like some of your items have stopped updating because your account currently has 659 products in monitoring, which is above your plan limit of 500. To fix this, you can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported overselling due to paused monitoring; account data confirms 659/500 products in monitoring (plan limit exceeded)."
+      "draftReply": "We notice that your account is currently monitoring 659 products, which exceeds your plan limit of 500 products. This means that monitoring has been paused for your newest products, leading to the stock update issues you experienced. To resolve this, you can either remove products from monitoring to get under your limit, or you can upgrade your plan yourself from Settings > Plan.",
+      "internalNote": "Customer reported overselling due to plan limit reached (659 products in monitoring against a 500 limit). Instructed them to remove products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T040",
@@ -515,8 +515,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store's connection to AutoDS has been lost, which is why your orders are missing. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Customer reported missing orders. Advised to reconnect from Settings > Stores > Reconnect."
+      "draftReply": "Hello. Your store is currently disconnected, which is why your orders are not syncing. Please reconnect your store from Settings > Stores > Reconnect. Rest assured that nothing is lost, and syncing will automatically restart within an hour.",
+      "internalNote": "Store is disconnected. Customer reported missing orders. Advised to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T042",
@@ -544,8 +544,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We cannot bring the listing back when the supplier removes it, so stock stays at 0 so nobody can order something that cannot be fulfilled. Please replace the supplier using Product > Change supplier or hide the product.",
-      "internalNote": "The customer asked about the supplier-removed product issue. Informed them to change the supplier or hide the product and did not promise a restock."
+      "draftReply": "Hello. The makeup brush set is currently unavailable at the source, which is why its stock is showing as zero. Unfortunately, we cannot bring the listing back or predict when suppliers will restock items. You can either replace the supplier by going to Product > Change supplier or hide the product.",
+      "internalNote": "Supplier removed product signal detected for makeup brush set. Informed customer to change supplier or hide product, and noted we cannot promise restocks."
     },
     {
       "ticket_id": "T043",
@@ -573,8 +573,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back since the product is unavailable at the source. Please use Product > Change supplier to replace the supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
-      "internalNote": "Supplier removed the product signal detected. Instructed customer to change supplier or hide product."
+      "draftReply": "We cannot bring the listing back when the supplier removes the product. Please replace the supplier via Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Customer reported unavailable makeup brush set due to supplier removal. Advised to replace supplier or hide product."
     },
     {
       "ticket_id": "T044",
@@ -602,8 +602,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import failed because the product has 300 variants, which exceeds the limit of 100 variants per listing. To resolve this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer reported import error. Account data shows variant_limit with 300 variants."
+      "draftReply": "We checked your import error for the product with 300 variants. A product can have at most 100 variants, so this item exceeds the limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before importing.",
+      "internalNote": "Customer reported import error on a product with 300 variants exceeding the 100-variant limit."
     },
     {
       "ticket_id": "T045",
@@ -631,8 +631,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You are currently monitoring 2611 products, which exceeds your plan limit of 2000 products. To fix this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price monitoring issues; account data shows 2611 products monitored against a 2000 plan limit."
+      "draftReply": "We see that monitoring is paused because you currently have 2611 products in monitoring, which exceeds your plan limit of 2000. To resolve this, you can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported monitor broken despite claiming to be under limit, but account data confirms plan limit is exceeded (2611 of 2000 monitored)."
     },
     {
       "ticket_id": "T047",
@@ -660,8 +660,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import failed because the product has 160 variants, which is over the limit of 100 variants. Please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Product import failed due to variant limit (160 variants for 1 listing)."
+      "draftReply": "It looks like the import is failing because the product exceeds the 100-variant limit, as it currently has 160 variants. To resolve this, please split the product into multiple listings of at most 100 variants each or remove variants you do not need before importing.",
+      "internalNote": "Customer reported import failure due to exceeding the 100 variant limit with 160 variants on Shopify."
     },
     {
       "ticket_id": "T049",
@@ -689,8 +689,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like monitoring is paused for 266 products because you are currently monitoring 1266 products, which is above your plan limit of 1000. To get your prices and stock updating again, you can either remove products from monitoring to fall back under your limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported overselling due to paused monitoring. Account data shows 1266 products monitored against a 1000 product plan limit. Advised self-service upgrade or removing products via Settings > Plan."
+      "draftReply": "We see that your monitoring is currently paused for 266 products because you have 1,266 products in monitoring while your plan limit is 1,000 products, which explains why the newest items stopped updating and stock appeared incorrect. To resolve this, you can either remove products from monitoring to get under your limit, or upgrade your plan yourself from Settings > Plan.",
+      "internalNote": "Customer reported overselling due to 266 products exceeding the plan limit of 1000. Advised them to remove products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T050",
@@ -718,8 +718,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import is failing because the product has 240 variants, which exceeds the maximum limit of 100 variants per product. To import successfully, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before trying again.",
-      "internalNote": "The product has 240 variants, exceeding the 100-variant limit, which caused the import to fail."
+      "draftReply": "We see that the import failed because the product has 240 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before importing again.",
+      "internalNote": "Customer reported import failure for a product with 240 variants. Instructed to split or reduce variants to meet the 100-variant limit."
     },
     {
       "ticket_id": "T051",
@@ -747,8 +747,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "es",
-      "draftReply": "Hola. Al revisar el estado de tu cuenta, vemos que hay 1160 productos en monitoreo, lo cual supera el límite de tu plan actual de 1000 productos. Para solucionarlo, puedes eliminar algunos productos del monitoreo o actualizar tu plan desde Settings > Plan.",
-      "internalNote": "Store is connected according to account data; customer incorrectly guessed store disconnection. Addressed plan limit of 1160 vs 1000."
+      "draftReply": "Hola. Tu tienda se encuentra conectada, pero la monitorización está en pausa porque tienes 1160 productos monitorizados y tu plan actual permite un límite de 1000. Para solucionar esto, puedes eliminar productos de la monitorización para quedar por debajo del límite o actualizar tu plan desde Settings > Plan.",
+      "internalNote": "Account data shows store is connected and plan limit is exceeded (1160/1000 monitoring), addressing the plan limit signal despite the customer's incorrect guess about store disconnection."
     },
     {
       "ticket_id": "T053",
@@ -776,8 +776,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 2312 products in monitoring, which is above your 2000 plan product limit. Because of this, monitoring has been paused for 312 products. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported mixed price updates; account data shows plan_limit reached (2312/2000 monitoring limit)."
+      "draftReply": "We notice that you currently have 2312 products in monitoring, which exceeds your plan limit of 2000. Because of this, monitoring for your newest products has been paused. To resolve this, you can either remove products from monitoring to get under your limit, or upgrade your plan directly from Settings > Plan.",
+      "internalNote": "Customer reported mixed price updates; account data shows plan limit reached (2312 / 2000 products). Advised customer to upgrade via Settings > Plan or reduce monitored count."
     },
     {
       "ticket_id": "T054",
@@ -805,8 +805,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like some of your products have stopped updating because your current plan limit has been reached, with 559 products currently in monitoring against your plan limit of 500. To fix this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported overselling; account data shows monitoring paused for 59 products due to plan limit (559/500). Advised customer to remove products or upgrade via Settings > Plan."
+      "draftReply": "We see that your monitoring is paused for 59 products because your account is currently monitoring 559 products against your plan limit of 500. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported overselling due to 59 products paused over plan limit (559/500). Instructed on self-service options via Settings > Plan or reducing monitored products."
     },
     {
       "ticket_id": "T055",
@@ -834,8 +834,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected due to modified permissions on Shopify; guided the customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Rest assured that nothing is lost and syncing will restart within an hour.",
+      "internalNote": "Store disconnected due to permission changes on Shopify. Guided the customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T056",
@@ -863,8 +863,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect the store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store disconnected detected via store_status and error_shown."
+      "draftReply": "Hello. Your store connection has been lost, which is why your products stopped updating. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour.",
+      "internalNote": "Store disconnected signal detected with error Store connection lost. Customer instructed to reconnect from Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T057",
@@ -892,8 +892,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import is failing because the silicone baking set has 240 variants, which exceeds the maximum limit of 100 variants per product. To fix this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer reported import failure for a product with 240 variants, exceeding the 100 variant limit. Guided customer to split the listing."
+      "draftReply": "We see that the import failed because the silicone baking set has 240 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before trying to import again.",
+      "internalNote": "Import failed due to variant limit (240 variants vs 100 max)."
     },
     {
       "ticket_id": "T058",
@@ -921,8 +921,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Customer reported all products stopped updating. Account data shows store_status is disconnected. Advised customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "We can see that your store's connection was interrupted. Please reconnect your store from Settings > Stores > Reconnect. Rest assured that nothing is lost; syncing restarts within an hour.",
+      "internalNote": "Store is disconnected based on account data, matching customer symptom of all products stopping at once."
     },
     {
       "ticket_id": "T059",
@@ -950,8 +950,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 2036 products in monitoring, which exceeds your plan limit of 2000 products. Because of this, the newest products above the limit have been paused from updating. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer is over their plan limit (2036 out of 2000 monitored) causing 36 products to be paused. Advised to remove products or upgrade via Settings > Plan."
+      "draftReply": "We have checked your account and see that your monitoring is currently paused because you have 2036 products in monitoring, which exceeds your plan limit of 2000. To resolve this, you can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Plan limit reached with 2036 products in monitoring against a limit of 2000."
     },
     {
       "ticket_id": "T060",
@@ -979,8 +979,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello, I am routing your ticket to the Billing team to assist you with your charge and refund request.",
-      "internalNote": "Routing billing-only ticket regarding refund and cancellation charge."
+      "draftReply": "I am routing your ticket to the Billing team to assist you with your refund and charges question.",
+      "internalNote": "Routing to Billing team as requested."
     },
     {
       "ticket_id": "T061",
@@ -1008,8 +1008,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "I see you are trying to import the garden hose nozzle, but it failed because it has 240 variants. A product can have at most 100 variants, so please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Product import failed due to variant limit (240 variants out of max 100)."
+      "draftReply": "It looks like the import failed because the product has 240 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need, and then try importing again.",
+      "internalNote": "Import failed due to variant limit (240 variants vs 100 max)."
     },
     {
       "ticket_id": "T062",
@@ -1037,8 +1037,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected with error Store connection lost. Advised customer to reconnect."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Rest assured that nothing is lost and syncing restarts within an hour.",
+      "internalNote": "Store is disconnected with error Store connection lost. Advised customer to reconnect from Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T063",
@@ -1068,8 +1068,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back or contact the supplier to relist products. You can either replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Customer asked if AutoDS can contact Amazon to relist a product and provided a phone number. Handled supplier_removed signal and omitted phone number."
+      "draftReply": "We cannot contact suppliers to relist items. Since the supplier listing was removed or is out of stock, AutoDS cannot bring the listing back. Please replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Customer asked to contact Amazon to relist a product. Account shows supplier_removed error."
     },
     {
       "ticket_id": "T064",
@@ -1097,8 +1097,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is paused because you currently have 2035 products in monitoring, which exceeds your plan limit of 2000. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price updates stopped for newer products. Account data confirms products_in_monitoring (2035) exceeds plan_product_limit (2000)."
+      "draftReply": "We notice that your store currently has 2035 products in monitoring, which exceeds your plan limit of 2000 products. Because of this, monitoring for your newest products has been paused while older ones continue working normally. To resolve this, you can either remove products from monitoring to get under your plan limit, or upgrade your plan directly through Settings > Plan.",
+      "internalNote": "Customer hit the plan limit with 2035 out of 2000 products monitored, causing newest products to pause."
     },
     {
       "ticket_id": "T066",
@@ -1126,8 +1126,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "The import failed because this product has 101 variants, which exceeds the maximum limit of 100 variants. Please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Product import failed due to variant_limit. The item has 101 variants, exceeding the 100 variant limit. Advised the customer to split the product into multiple listings of at most 100 variants each."
+      "draftReply": "We see that the import failed because the product has 101 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before importing.",
+      "internalNote": "Import failed due to variant limit. Product has 101 variants."
     },
     {
       "ticket_id": "T068",
@@ -1155,8 +1155,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store connection was lost, which is why syncing has stopped. Please reconnect the store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected with error Store connection lost. Advised customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "It looks like your store connection has been lost, which is why your syncing has stopped. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour after you reconnect.",
+      "internalNote": "Store disconnected with error Store connection lost."
     },
     {
       "ticket_id": "T069",
@@ -1184,8 +1184,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We cannot bring the listing back when the supplier removes it, so AutoDS keeps the stock at 0 to prevent unfulfillable orders. You can replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Supplier removed product signal detected for dog harness. Informed customer to change supplier or hide product."
+      "draftReply": "AutoDS cannot bring the listing back once the supplier removes it. Please use Product > Change supplier to replace the supplier or hide the product, as stock stays at 0 so nobody can order something that cannot be fulfilled. Please note that we cannot promise whether the supplier will restock the item.",
+      "internalNote": "Supplier removed product signal detected for dog harness. Guided customer to change supplier or hide listing and avoided restock promises."
     },
     {
       "ticket_id": "T071",
@@ -1213,8 +1213,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello, I am routing your ticket to the Billing team to assist you with your charge and refund request.",
-      "internalNote": "Customer is asking about a charge and refund after cancelling trial. Routing to Billing team as requested."
+      "draftReply": "I am routing your ticket to the Billing team regarding the charge after your trial cancellation.",
+      "internalNote": "Routing billing and refund inquiry to Billing team."
     },
     {
       "ticket_id": "T072",
@@ -1242,8 +1242,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that your garden hose nozzle shows as out of stock because the supplier removed the product or it is currently unavailable at the source. AutoDS cannot bring the listing back once the supplier removes it. To resolve this, you can replace the supplier by going to Product > Change supplier or hide the product from your store.",
-      "internalNote": "Product out of stock due to supplier removal. Advised customer to change supplier or hide the product."
+      "draftReply": "AutoDS cannot bring the listing back since the supplier listing was removed or is out of stock with no date. You can replace the supplier via Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Supplier removed signal detected for the garden hose nozzle; advised the customer to change supplier or hide the product."
     },
     {
       "ticket_id": "T073",
@@ -1272,7 +1272,7 @@
       "isVague": false,
       "language": "en",
       "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected due to password change. Instructed customer to reconnect from Settings > Stores > Reconnect."
+      "internalNote": "Store is disconnected after password change; instructed customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T075",
@@ -1300,8 +1300,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello! We notice your store is currently disconnected, which is why your orders are not syncing. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
+      "internalNote": "Store is disconnected and orders are missing; instructed customer to reconnect from Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T076",
@@ -1329,8 +1329,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back when the supplier removes or makes the product unavailable. Please use Product > Change supplier to select a new supplier or hide the product.",
-      "internalNote": "Supplier removed the product. Advised customer to change supplier or hide the item, and noted that we cannot promise supplier restocks."
+      "draftReply": "The silicone baking set went unavailable at the source, which is why stock shows as 0. AutoDS cannot bring the listing back, so you will need to replace the supplier via Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Customer reported silicone baking set unavailable. Account data confirms supplier removed the product error. Advised changing supplier or hiding the product."
     },
     {
       "ticket_id": "T077",
@@ -1358,8 +1358,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back once the supplier removes it. Please replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Customer asked about a product removed by the supplier. Advised on changing the supplier or hiding the listing."
+      "draftReply": "We see that your travel organizer is currently unavailable at the source, which is why AutoDS cannot bring the listing back. You will need to replace the supplier via Product > Change supplier or hide the product, as we cannot bring the listing back or promise that supplier restocks will happen.",
+      "internalNote": "Supplier removed detected for product with variant count 8; informed customer to change supplier or hide product."
     },
     {
       "ticket_id": "T078",
@@ -1387,8 +1387,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We cannot bring the listing back if the supplier has removed it. Please replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Customer asked about a garden hose nozzle removed by the supplier. Account shows error Product unavailable at source. Advised to change supplier or hide the product."
+      "draftReply": "We cannot bring the listing back, as the supplier has removed it or it is out of stock with no return date. Please use Product > Change supplier to replace the supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Customer reported supplier removed the garden hose nozzle. Account data shows Product unavailable at source error. Instructed customer to change supplier or hide the product."
     },
     {
       "ticket_id": "T079",
@@ -1416,8 +1416,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Instructed customer to use Settings > Stores > Reconnect."
+      "draftReply": "To resolve the red disconnected badge, please go to Settings > Stores > Reconnect to reconnect your store. Rest assured that nothing is lost, and syncing will automatically restart within an hour.",
+      "internalNote": "Store is disconnected. Instructed the customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T080",
@@ -1445,8 +1445,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "To fix the red disconnected badge, please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "To get your store back online, please go to Settings > Stores > Reconnect and reconnect your store. Please rest assured that nothing is lost and syncing will restart within an hour.",
+      "internalNote": "Store is disconnected with error Store connection lost. Guided customer to reconnect."
     },
     {
       "ticket_id": "T081",
@@ -1474,7 +1474,7 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store connection has been lost, which is why your products stopped updating. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
+      "draftReply": "We noticed that your store connection has been lost, which is why your products stopped updating. Please reconnect your store by going to Settings > Stores > Reconnect. Please rest assured that nothing is lost and syncing will automatically restart within an hour.",
       "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
     },
     {
@@ -1503,8 +1503,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store's connection was interrupted, which is why your orders and price updates have stopped. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "It looks like your store connection was lost, which is why syncing stopped. Please reconnect your store by going to Settings > Stores > Reconnect. Please be assured that nothing is lost and syncing will automatically restart within an hour.",
+      "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T083",
@@ -1532,8 +1532,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that the silicone baking set has become unavailable at the supplier, which is why stock shows as 0. AutoDS cannot bring the listing back once the supplier removes it. To resolve this, you can replace the supplier by going to Product > Change supplier or hide the product.",
-      "internalNote": "Customer reported supplier removed product for the silicone baking set; advised to change supplier or hide listing."
+      "draftReply": "The supplier has removed or is out of stock of the silicone baking set. Unfortunately, we cannot bring the listing back or promise when suppliers will restock items. You can replace the supplier by going to Product > Change supplier or hide the product to keep stock at zero.",
+      "internalNote": "Customer reported product unavailable at source for the silicone baking set; advised to change supplier or hide listing per guide."
     },
     {
       "ticket_id": "T084",
@@ -1561,8 +1561,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import failed because the makeup brush set has 180 variants, which exceeds the maximum limit of 100 variants per product. To resolve this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "The product has 180 variants, exceeding the 100-variant limit, triggering the import failure. Advised the customer to split the product into multiple listings of at most 100 variants each."
+      "draftReply": "We checked your import for the makeup brush set and found that it has 180 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before trying to import again.",
+      "internalNote": "Product import failed due to variant limit (180 variants out of max 100)."
     },
     {
       "ticket_id": "T085",
@@ -1590,8 +1590,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Some products are not updating because you currently have 2462 products in monitoring, which exceeds your plan limit of 2000 products. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported partial price updating; account data shows monitoring is paused for 462 products due to plan limit (2462/2000). Advised to remove products or upgrade via Settings > Plan."
+      "draftReply": "You currently have 2462 products in monitoring, which exceeds your plan limit of 2000 products. Because of this, monitoring has been paused for 462 products. To resolve this, you can either remove products from monitoring to get under your limit or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported price updates failing. Account data shows 2462 products in monitoring against a plan limit of 2000, with 462 products paused. Advised customer to remove products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T086",
@@ -1619,8 +1619,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": true,
       "language": "en",
-      "draftReply": "We noticed your store connection was lost. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour. Could you please confirm if this resolves the issue?",
-      "internalNote": "Customer message was vague, but account data shows store_status is disconnected with error Store connection lost. Advised store reconnection."
+      "draftReply": "We see that your store connection has been lost. Please reconnect your store from Settings > Stores > Reconnect. Please rest assured that nothing is lost and syncing restarts within an hour. Could you please confirm if you are experiencing any other issues?",
+      "internalNote": "Customer reported store is broken; account data shows store_status is disconnected with error Store connection lost. Guided customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T087",
@@ -1648,8 +1648,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import failed because the product has 240 variants, which exceeds the maximum limit of 100 variants. Please split this product into multiple listings of at most 100 variants each, or remove the variants you do not need before trying to import again.",
-      "internalNote": "Import failed due to variant limit (240 variants vs max 100). Advised customer to split into multiple listings of at most 100 variants each."
+      "draftReply": "I checked your account and see that the dog harness has 240 variants, which exceeds the 100-variant limit per product. To successfully import it, please split the product into multiple listings of at most 100 variants each or remove the variants you do not need.",
+      "internalNote": "Customer reported import failure for a product with 240 variants, exceeding the 100-variant limit."
     },
     {
       "ticket_id": "T089",
@@ -1677,8 +1677,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that your product has 101 variants, which exceeds the limit of 100 variants per product. To successfully import it, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need.",
-      "internalNote": "Customer reported import failure due to variant limit with 101 variants."
+      "draftReply": "Your current variant count for this product is 101, which is above the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need.",
+      "internalNote": "Customer reported import failure due to 101 variants exceeding the 100-variant limit. Instructed to split or reduce variants."
     },
     {
       "ticket_id": "T090",
@@ -1706,8 +1706,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import is failing because the product has 240 variants, which exceeds the maximum limit of 100 variants per listing. To resolve this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before trying to import again.",
-      "internalNote": "Product import failed due to variant limit. Account has 240 variants on the item against the 100 max limit."
+      "draftReply": "We see that the import failed because the product has 240 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before trying to import again.",
+      "internalNote": "Customer reported import failure for a product with 240 variants. Advised to split into listings of 100 variants or fewer."
     },
     {
       "ticket_id": "T091",
@@ -1735,8 +1735,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store connection has been lost, which is why your orders and syncing have stopped. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected with error Store connection lost. Advised customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Hello. Your store is currently disconnected, which is why your orders and updates are not coming through. Please reconnect your store by going to Settings > Stores > Reconnect. Nothing is lost, and syncing will automatically restart within an hour.",
+      "internalNote": "Store is disconnected. Customer asked about missing orders and outage. Advised store reconnection via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T092",
@@ -1764,8 +1764,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store connection was interrupted. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store disconnected due to permission changes on Shopify. Guided customer to reconnect."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Rest assured that nothing is lost and syncing will restart within an hour.",
+      "internalNote": "Store disconnected after permission changes on Shopify; guided customer to reconnect via Settings."
     },
     {
       "ticket_id": "T093",
@@ -1793,8 +1793,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back since the product is unavailable at the source. Please replace the supplier via Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled. Please note that we cannot promise whether the supplier will restock the item.",
-      "internalNote": "Customer reported unavailable resistance bands. Guided to change supplier or hide product."
+      "draftReply": "The supplier has removed or is out of stock for the resistance bands. AutoDS cannot bring the listing back, and we cannot promise when or if the supplier will restock. You can replace the supplier by going to Product > Change supplier or hide the product so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Customer reported unavailable resistance bands. Account data shows Product unavailable at source. Advised to change supplier or hide product."
     },
     {
       "ticket_id": "T094",
@@ -1822,8 +1822,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 231 products in monitoring, which exceeds your plan limit of 200, so your newest products have paused updating. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price updates stopped for newest products. Account data shows 231 products monitored against a plan limit of 200 (Monitoring paused for 31 products error). Advised customer to remove monitored products or upgrade via Settings > Plan."
+      "draftReply": "We see that monitoring is currently paused for 31 products, which is above your 200-product plan limit (you have 231 products in monitoring). To fix this, you can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Plan limit reached: 231 products in monitoring against a limit of 200. Advised customer to upgrade via Settings > Plan or remove monitored products."
     },
     {
       "ticket_id": "T095",
@@ -1851,8 +1851,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back when it becomes unavailable at the source. Please replace the supplier using Product > Change supplier or hide the product, as stock stays at 0 so nobody can order something that cannot be fulfilled.",
-      "internalNote": "Product unavailable at source (AliExpress supplier removed). Advised to change supplier or hide listing."
+      "draftReply": "We are sorry to see that the product has become unavailable at the source. AutoDS cannot bring the listing back once the supplier removes it. You will need to replace the supplier via Product > Change supplier or hide the product. Please note that stock stays at zero so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Customer asked about supplier restock for an unavailable product; advised replacing supplier or hiding the listing."
     },
     {
       "ticket_id": "T096",
@@ -1880,8 +1880,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import failed because this product has 300 variants, which exceeds the limit of 100 variants per listing. To resolve this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer experienced a variant limit error with 300 variants. Advised to split into multiple listings of at most 100 variants."
+      "draftReply": "We see the import error on your product, which has 300 variants. Since a product can have at most 100 variants, please split the product into multiple listings of at most 100 variants each or remove variants you do not need before trying to import again.",
+      "internalNote": "The product has 300 variants, exceeding the 100-variant limit, triggering the import failure."
     },
     {
       "ticket_id": "T100",
@@ -1910,7 +1910,7 @@
       "isVague": false,
       "language": "en",
       "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected due to permission changes on eBay; instructed customer to reconnect from Settings > Stores > Reconnect."
+      "internalNote": "Store disconnected due to permission changes on eBay."
     },
     {
       "ticket_id": "T102",
@@ -1940,8 +1940,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that your makeup brush set is showing out of stock because the supplier listing was removed or is unavailable at the source. AutoDS cannot bring the listing back, so you will need to replace the supplier by going to Product > Change supplier or hide the product.",
-      "internalNote": "Supplier removed for the makeup brush set. Customer asked for a phone call, which was ignored."
+      "draftReply": "We see that your makeup brush set is out of stock because the supplier removed or made the product unavailable at source. AutoDS cannot bring the listing back. Please replace the supplier using Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Customer reported makeup brush set out of stock. Account data shows supplier_removed error."
     },
     {
       "ticket_id": "T103",
@@ -1969,8 +1969,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like some of your products have stopped updating because your monitored count of 2098 exceeds your plan limit of 2000. You can resolve this by either removing products from monitoring to get under your limit, or upgrading your plan from Settings > Plan.",
-      "internalNote": "Customer reported mixed price updates. Account data shows 2098 products monitored against a 2000 plan limit, causing monitoring to pause for excess products."
+      "draftReply": "Some products have stopped updating because you are currently monitoring 2,098 products, which exceeds your plan limit of 2,000 products. To get all your products updating again, you can either remove products from monitoring to get under your limit or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported partially updating prices. Account data shows monitoring limit exceeded at 2,098 out of 2,000 allowed products."
     },
     {
       "ticket_id": "T104",
@@ -1998,8 +1998,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 543 products in monitoring, which exceeds your plan limit of 500 products. To get your new items updating, you can either remove some products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported sync issue on new items; account data shows monitoring limit exceeded (543/500)."
+      "draftReply": "It looks like your monitoring is currently paused because you have 543 products in monitoring, which exceeds your plan limit of 500 products. To get your new items updating, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer has 543 products monitored against a 500 product plan limit causing new items to pause."
     },
     {
       "ticket_id": "T105",
@@ -2027,8 +2027,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "es",
-      "draftReply": "Hola. Para solucionar esto, por favor reconecta tu tienda desde Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Hola. Para solucionar el problema de conexión, por favor reconecta tu tienda desde Settings > Stores > Reconnect. No te preocupes, nada se pierde y la sincronización se reiniciará en el transcurso de una hora.",
+      "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect and reassured them sync restarts within an hour."
     },
     {
       "ticket_id": "T106",
@@ -2056,8 +2056,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see your import failed because this product has 120 variants, which is above the maximum of 100. To import it successfully, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Product import failed due to variant limit (120 variants on a 100-variant limit product)."
+      "draftReply": "We see that the import failed because the product has 120 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before trying to import again.",
+      "internalNote": "Customer reported import failure for garden hose nozzle. Account data shows 120 variants, exceeding the 100-variant limit."
     },
     {
       "ticket_id": "T107",
@@ -2085,8 +2085,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store's connection has been interrupted, which is why your products stopped updating. Please reconnect the store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Guided customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Please reconnect the store from Settings > Stores > Reconnect. Rest assured that nothing is lost and syncing restarts within an hour.",
+      "internalNote": "Store is disconnected and products stopped updating. Advised the customer to reconnect from Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T108",
@@ -2114,8 +2114,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back or contact the supplier to relist products. You can replace the supplier by going to Product > Change supplier or hide the product.",
-      "internalNote": "Customer asked to contact CJ supplier for a removed product. Instructed to change supplier or hide listing."
+      "draftReply": "We understand you would like your kids' rain boots relisted, but AutoDS cannot bring the listing back or contact the supplier to restock items. You can replace the supplier by going to Product > Change supplier or hide the product so stock stays at zero.",
+      "internalNote": "Customer asked to contact CJ to relist a product. Account shows Product unavailable at source. Advised to change supplier or hide the product."
     },
     {
       "ticket_id": "T110",
@@ -2143,8 +2143,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back because the supplier removed or made the product unavailable. Please replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Customer reported out-of-stock yoga mat; account data shows Product unavailable at source for a single product."
+      "draftReply": "We see that your yoga mat is currently unavailable at the source. AutoDS cannot bring the listing back once the supplier removes it. To resolve this, you can replace the supplier by going to Product > Change supplier or hide the product from your store. Stock stays at zero so nobody can order something that cannot be fulfilled.",
+      "internalNote": "The product shows as unavailable at the source. Advised the customer to change the supplier or hide the listing."
     },
     {
       "ticket_id": "T111",
@@ -2172,8 +2172,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that your account is currently monitoring 1214 products, which is above your plan limit of 1000 products. To get your new items syncing, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported sync issues on new items. Account data shows monitoring 1214 of 1000 products (plan_limit). Advised customer to remove products or upgrade via Settings > Plan."
+      "draftReply": "We see that your monitoring usage has reached 1214 products, which exceeds your current plan limit of 1000 products. To get your new items updating again, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Plan limit reached at 1214 of 1000 monitored products causing new items to pause."
     },
     {
       "ticket_id": "T112",
@@ -2201,8 +2201,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello. I am routing your ticket to the Billing team to assist you with your question regarding your plan price this month.",
-      "internalNote": "Customer is asking about a billing and plan price question; routing to Billing team per guidelines."
+      "draftReply": "Routing this ticket to the Billing team regarding your plan price question.",
+      "internalNote": "Customer asking about plan price increase, routing to Billing."
     },
     {
       "ticket_id": "T113",
@@ -2230,8 +2230,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that your garden hose nozzle is showing as unavailable at source because the supplier removed or ran out of stock for that item. AutoDS cannot bring the listing back once the supplier removes it. To fix this, you can replace the supplier by going to Product > Change supplier or hide the product from your store.",
-      "internalNote": "Customer reported out-of-stock garden hose nozzle; account data shows error_shown Product unavailable at source. Advised changing supplier or hiding the product."
+      "draftReply": "We see that the supplier has removed this product or it is out of stock at the source, which is why the stock shows as zero. AutoDS cannot bring the listing back, so you will need to replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Supplier removed product signal detected. Advised customer to change supplier or hide the product."
     },
     {
       "ticket_id": "T114",
@@ -2259,8 +2259,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "The dog harness is unavailable because the supplier removed or out-of-stock the listing. AutoDS cannot bring the listing back. Please use Product > Change supplier to replace the supplier or hide the product, as stock stays at 0 so nobody can order something that cannot be fulfilled.",
-      "internalNote": "Supplier removed product signal detected for dog harness."
+      "draftReply": "The supplier has removed the listing or it is out of stock. AutoDS cannot bring the listing back. Please replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Supplier removed the product for the dog harness; informed customer to change supplier or hide the item."
     },
     {
       "ticket_id": "T115",
@@ -2288,8 +2288,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Customer reported prices stuck and orders missing. Account data confirms store_disconnected with error Store connection lost. Advised store reconnection."
+      "draftReply": "It looks like your store connection has been lost, which is why syncing has stopped. Please reconnect your store from Settings > Stores > Reconnect. Please be assured that nothing is lost and syncing restarts within an hour.",
+      "internalNote": "Store is disconnected with store_status disconnected and error Store connection lost. Advised customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T117",
@@ -2317,8 +2317,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "de",
-      "draftReply": "Hallo, der Import schlägt fehl, da das Produkt 120 Varianten hat und das Maximum von 100 Varianten überschreitet. Bitte teilen Sie das Produkt in mehrere Listings auf oder entfernen Sie nicht benötigte Varianten vor dem Import.",
-      "internalNote": "Customer reported import failure due to too many variants; account shows 120 variants against the 100 variant limit. Advised to split into multiple listings."
+      "draftReply": "Hallo, der Import schlägt fehl, da das Produkt das Limit von maximal 100 Varianten überschreitet. Bitte teilen Sie das Produkt in mehrere Angebote mit jeweils höchstens 100 Varianten auf oder entfernen Sie nicht benötigte Varianten, bevor Sie den Import erneut versuchen.",
+      "internalNote": "Customer reported import failure due to too many variants; product has 120 variants, exceeding the 100-variant limit. Instructed to split or reduce variants."
     },
     {
       "ticket_id": "T118",
@@ -2346,8 +2346,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 264 products in monitoring while your plan limit is 200, which is why some products have paused updating. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported partially updating prices. Account data confirms plan limit reached (264/200 monitored). Advised self-serve upgrade via Settings > Plan or reducing monitored products."
+      "draftReply": "We checked your account data and found that your monitored products currently exceed your plan limit, as you have 264 products in monitoring while your plan allows up to 200. This is why some prices are updating while others are paused. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported prices partially updating. Account data shows monitoring is paused for 64 products due to exceeding the plan limit of 200 (currently at 264 products)."
     },
     {
       "ticket_id": "T119",
@@ -2375,8 +2375,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected due to password change. Instructed customer to reconnect from Settings > Stores > Reconnect."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Rest assured that nothing is lost, and syncing will automatically restart within an hour.",
+      "internalNote": "Store is disconnected after Shopify password change. Guided customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T120",
@@ -2404,8 +2404,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "I am routing your ticket to the Billing team to assist you with your invoice and company VAT number.",
-      "internalNote": "Customer is asking about an invoice with a VAT number, which is a billing inquiry. Routing to Billing team."
+      "draftReply": "Hello. I am routing your ticket to the Billing team regarding your request for an invoice with your company VAT number.",
+      "internalNote": "Customer is asking about an invoice with VAT number. Routing to Billing per guidelines."
     },
     {
       "ticket_id": "T121",
@@ -2433,8 +2433,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello. Regarding the product import issue, the item has 120 variants, which exceeds the limit of 100 variants. To resolve this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer reported import failure for a product with 120 variants (exceeding the 100-variant limit). Guided the customer to split the product into multiple listings of at most 100 variants each or remove unneeded variants."
+      "draftReply": "We see the import error on that product because it has 120 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove the variants you do not need.",
+      "internalNote": "Product import failed due to variant limit. Customer has 120 variants on the item."
     },
     {
       "ticket_id": "T122",
@@ -2462,8 +2462,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Guided customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "It looks like your store connection has been lost. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
+      "internalNote": "Store disconnected detected with error Store connection lost. Guided the customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T123",
@@ -2491,8 +2491,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We understand you are looking for the car phone holder from Temu. When a supplier removes a product or it becomes unavailable, AutoDS cannot bring the listing back. Please use Product > Change supplier to replace the supplier or hide the product.",
-      "internalNote": "Customer asked about a product removed by the supplier (Temu). Guided the customer to change the supplier or hide the product."
+      "draftReply": "The supplier has removed this product or it is currently out of stock. We cannot bring the listing back, so you will need to replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Customer reported a removed supplier for a product (Temu car phone holder). Advised to change supplier or hide the product."
     },
     {
       "ticket_id": "T126",
@@ -2521,7 +2521,7 @@
       "isVague": false,
       "language": "en",
       "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected due to a password change. Advised customer to reconnect via Settings > Stores > Reconnect."
+      "internalNote": "Store is disconnected due to a changed password. Provided reconnect steps."
     },
     {
       "ticket_id": "T127",
@@ -2549,8 +2549,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 2260 products in monitoring, which exceeds your plan limit of 2000. Because of this, monitoring has been paused for 260 products. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported prices not updating; account data shows monitoring paused for 260 products due to plan limit (2260/2000)."
+      "draftReply": "Some products stop updating price and stock because you currently have 2260 products in monitoring, which exceeds your plan limit of 2000. To resolve this, you can either remove products from monitoring to get under your plan limit, or upgrade your plan yourself by going to Settings > Plan.",
+      "internalNote": "Customer reported inconsistent price updates. Account data confirms plan limit is exceeded (2260/2000 monitored products). Advised customer to remove monitored products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T128",
@@ -2578,8 +2578,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "The import failed because this product has 120 variants, which exceeds the maximum limit of 100 variants. Please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer reported import failure for a product with 120 variants, exceeding the 100 variant limit."
+      "draftReply": "I see that your product has 120 variants, which exceeds the limit. A product can have at most 100 variants. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before importing.",
+      "internalNote": "Customer reported import failure for a product with 120 variants. Guided them to split the product or remove variants."
     },
     {
       "ticket_id": "T129",
@@ -2607,8 +2607,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello. I am routing your ticket to the Billing team regarding the charge after your trial cancellation.",
-      "internalNote": "Customer is asking about a refund after cancelling the trial. Routing to Billing."
+      "draftReply": "Routing this ticket to the Billing team to assist you with your charge and refund request.",
+      "internalNote": "Customer is asking about a charge and refund after cancelling a trial. No tech signals detected; routing to Billing."
     },
     {
       "ticket_id": "T130",
@@ -2636,8 +2636,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "I am routing your ticket to the Billing team regarding the charge after cancelling your trial.",
-      "internalNote": "Customer requested a refund after cancelling trial. Routed to Billing."
+      "draftReply": "I am routing your ticket to the Billing team to assist you with your charge and refund request.",
+      "internalNote": "Customer asking about charges and refund after cancelling trial. Routed to billing."
     },
     {
       "ticket_id": "T131",
@@ -2665,8 +2665,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Some of your products have stopped updating because you are currently monitoring 1348 products, which is above your plan limit of 1000. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported half the catalog stopped updating. Account data shows monitoring paused for 348 products (plan limit) with 1348 monitored against a 1000 limit."
+      "draftReply": "We see that your monitoring is paused because you currently have 1348 products in monitoring, which exceeds your plan limit of 1000. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported stopped updates; account data shows monitoring paused for 348 products due to plan limit."
     },
     {
       "ticket_id": "T132",
@@ -2694,8 +2694,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Some of your products have stopped updating because you currently have 1037 products in monitoring, which exceeds your plan limit of 1000. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer has 1037 products monitored against a plan limit of 1000, causing monitoring to pause for products exceeding the limit."
+      "draftReply": "Some of your items have stopped updating because your monitored count of 1037 currently exceeds your plan limit of 1000. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer hit plan limit with 1037 monitored against 1000 limit."
     },
     {
       "ticket_id": "T133",
@@ -2723,8 +2723,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back when the supplier removes it or makes it unavailable. Please use Product > Change supplier to replace the supplier or hide the product.",
-      "internalNote": "Supplier removed product signal addressed; stock is zero and customer was advised to change supplier or hide the product."
+      "draftReply": "AutoDS cannot bring the listing back once the supplier removes it. You can replace the supplier by going to Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Customer asked about a supplier-removed product (kids rain boots). Guided to change supplier or hide the product."
     },
     {
       "ticket_id": "T134",
@@ -2752,8 +2752,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store disconnected due to password change; advised customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost, and syncing restarts within an hour.",
+      "internalNote": "Store is disconnected after Shopify password change; directed customer to reconnect via settings."
     },
     {
       "ticket_id": "T135",
@@ -2781,8 +2781,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "I am routing your request to the Billing team to assist you with your charge and refund question.",
-      "internalNote": "Routing ticket to the Billing team regarding charges and refund request."
+      "draftReply": "I am routing your request to the Billing team regarding the charge after your trial cancellation.",
+      "internalNote": "Customer asking about a refund after trial cancellation. Routed to Billing."
     },
     {
       "ticket_id": "T136",
@@ -2813,7 +2813,7 @@
       "isVague": false,
       "language": "en",
       "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Provided path Settings > Stores > Reconnect and standard reassurance."
+      "internalNote": "Store is disconnected and customer shared credentials; instructed customer to reconnect via Settings > Stores > Reconnect and ignored redacted credentials."
     },
     {
       "ticket_id": "T138",
@@ -2841,8 +2841,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is paused because you currently have 1,296 products in monitoring, which exceeds your plan limit of 1,000 products. To get your newest products updating again, you can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported newest products stopped updating prices while old ones work; account data shows 1296 products in monitoring against a plan limit of 1000. Advised customer to remove products or upgrade via Settings > Plan."
+      "draftReply": "It looks like your monitoring is currently paused because you have 1296 products in monitoring, which exceeds your plan limit of 1000 products. To get your newest products updating again, you can either remove some products from monitoring to stay under your limit or upgrade your plan from Settings > Plan.",
+      "internalNote": "Plan limit reached (1296/1000 products). Advised customer to remove products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T139",
@@ -2870,8 +2870,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that your resistance bands are showing as out of stock because the supplier has removed the product or it is unavailable at source. AutoDS cannot bring the listing back, so we recommend replacing the supplier by going to Product > Change supplier or hiding the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
-      "internalNote": "Customer reported out of stock resistance bands; account data indicates supplier unavailable at source for one product while store status is connected and within plan limits."
+      "draftReply": "It looks like the supplier removed the listing or it is currently out of stock. AutoDS cannot bring the listing back, so you can either replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Supplier removed product signal detected; advised the customer to change supplier or hide the product."
     },
     {
       "ticket_id": "T141",
@@ -2899,8 +2899,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is paused because you currently have 505 products in monitoring against your plan limit of 500. To resume updating, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported half the catalog stopped updating. Account data shows 505 products in monitoring vs 500 plan limit, with the monitoring paused error message."
+      "draftReply": "You currently have 505 products in monitoring, which exceeds your plan limit of 500. Some products have paused updating as a result. To resolve this, you can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported half the catalog stopped updating. Account data shows 505 products in monitoring against a limit of 500, with monitoring paused for 5 products. Advised customer on removing products or upgrading via Settings > Plan."
     },
     {
       "ticket_id": "T142",
@@ -2928,8 +2928,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back or contact the supplier for relisting. You will need to replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Customer asked to contact CJ to relist a product. Account shows Product unavailable at source for a 10-variant product. Advised to change supplier or hide the product."
+      "draftReply": "We cannot bring the listing back if the supplier has removed it. Please replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Supplier removed product signal detected; advised customer to change supplier or hide the product."
     },
     {
       "ticket_id": "T143",
@@ -2957,8 +2957,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 217 products in monitoring, which exceeds your plan limit of 200 products. To get your new items updating, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported sync issues; account data shows monitoring paused for 17 products due to plan limit (217 monitored vs 200 limit)."
+      "draftReply": "We see that your monitoring limit has been reached, with 217 products currently in monitoring against your plan limit of 200, which has paused price and stock updates for your newest items. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported sync issues on new items due to plan limit (217 monitored vs 200 plan limit). Advised customer to upgrade via Settings > Plan or remove products."
     },
     {
       "ticket_id": "T144",
@@ -2986,8 +2986,8 @@
       "reconnectAttemptsExhausted": true,
       "isVague": false,
       "language": "en",
-      "draftReply": "I see that you have already reconnected your store twice and it is still disconnected. I am escalating this ticket to a human agent so we can investigate further and get this resolved for you.",
-      "internalNote": "Store is disconnected and customer has already reconnected twice. Escalating to human agent."
+      "draftReply": "I see that you have already tried reconnecting your store twice and it remains disconnected. I am escalating this to our human agents so our technical team can take a closer look and help get your connection restored as soon as possible.",
+      "internalNote": "Store is disconnected and the customer has already attempted reconnection twice. Escalating to human agent as per guide."
     },
     {
       "ticket_id": "T145",
@@ -3015,8 +3015,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is paused because you currently have 222 products in monitoring, which is above your plan limit of 200. To get these updating again, you can either remove some products from monitoring or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price syncing issues on newest products. Account data shows monitoring paused due to plan limit (222 out of 200 products monitored)."
+      "draftReply": "It looks like your monitoring is paused because you currently have 222 products in monitoring, which exceeds your plan limit of 200. To fix this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Plan limit reached with 222 monitored products against a limit of 200."
     },
     {
       "ticket_id": "T147",
@@ -3044,8 +3044,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import is failing because the product has 180 variants, which exceeds the limit of 100 variants per listing. To fix this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Import failed due to variant limit (180 variants out of max 100)."
+      "draftReply": "We see that the import failed because the makeup brush set has 180 variants, which exceeds the 100-variant limit. To fix this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
+      "internalNote": "Customer reported import failure for a product with 180 variants, exceeding the 100-variant limit. Instructed to split the product or remove excess variants."
     },
     {
       "ticket_id": "T148",
@@ -3073,8 +3073,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store disconnected detected; guided customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "To resolve this, please reconnect your store from Settings > Stores > Reconnect. Please be assured that nothing is lost and syncing restarts within an hour.",
+      "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T041",
@@ -3102,8 +3102,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "A product with 100 variants is within the limit, as a product can have at most 100 variants. Regarding the Import failed (500) error you encountered, we see the issue, it is with our team, and we will update you.",
-      "internalNote": "Customer asked about variant limit for 100 variants, which is allowed. Account shows platform_bug with error Import failed (500)."
+      "draftReply": "Your current product has 100 variants, which is within the 100-variant limit. Regarding the import failing with the Import failed (500) error, we are aware of this technical issue on our side and our team is working on it. We will keep you updated as soon as it is resolved.",
+      "internalNote": "Customer asked about variant limit (100 variants is within limit). Account shows platform_bug with Import failed (500) error."
     },
     {
       "ticket_id": "T149",
@@ -3131,8 +3131,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello, I am routing your request to the Billing team regarding the refund for the add-on you purchased.",
-      "internalNote": "Routing billing request regarding refund for add-on to Billing team."
+      "draftReply": "Routing your ticket to the Billing team regarding the refund for the add-on you bought yesterday.",
+      "internalNote": "Customer is asking about a refund for an add-on. Routed to Billing."
     },
     {
       "ticket_id": "T150",
@@ -3160,8 +3160,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello. The supplier has removed the bike light or it is out of stock with no return date. AutoDS cannot bring the listing back, so please replace the supplier using Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled. Please note that we cannot promise whether or when suppliers will restock items.",
-      "internalNote": "The product is unavailable at the source. Advised the customer to change the supplier or hide the product, and noted that supplier restocks cannot be promised."
+      "draftReply": "We understand you are inquiring about the bike light that went unavailable overnight. AutoDS cannot bring the supplier listing back once it is removed or unavailable at source. Please replace the supplier via Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled. Please note that we cannot promise whether the supplier will restock the item.",
+      "internalNote": "Supplier removed signal detected. Advised customer to change supplier or hide the product and clarified that we cannot promise supplier restocks."
     },
     {
       "ticket_id": "T151",
@@ -3189,8 +3189,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": true,
       "language": "en",
-      "draftReply": "It looks like one of your supplier listings has been removed or is out of stock. AutoDS cannot bring the listing back, so you will need to replace the supplier via Product > Change supplier or hide the product. Stock stays at zero so nobody can order something that cannot be fulfilled. Could you please let me know if you need help with anything else?",
-      "internalNote": "Customer message was vague (\"\"), but account data shows supplier_removed error (\"Product unavailable at source\"). Replied with the supplier removal guide and a closing question."
+      "draftReply": "We noticed that your product is unavailable at source because the supplier listing was removed or is out of stock. AutoDS cannot bring the listing back, so you will need to replace the supplier via Product > Change supplier or hide the product so nobody can order something that cannot be fulfilled. Please let us know if you have any other questions.",
+      "internalNote": "Customer sent a vague message but account data shows supplier removed error for the product."
     },
     {
       "ticket_id": "T152",
@@ -3222,8 +3222,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store connection was lost, which stopped your price and stock updates. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour. Regarding the item showing as unavailable, the supplier has removed or is out of stock of that listing. Since AutoDS cannot bring it back, please replace the supplier via Product > Change supplier or hide the product. Finally, your monitoring count of 1077 exceeds your plan limit of 1000. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported stopped updates and unavailable item. Account data shows disconnected store, supplier removed error, and plan limit exceeded (1077/1000). Addressed store reconnection, supplier replacement, and plan limit options."
+      "draftReply": "Hello. I see that your store is currently disconnected, which is why your prices have stopped updating. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour. Regarding the item showing as unavailable at the supplier, AutoDS cannot bring the listing back once the supplier removes it. You can either replace the supplier via Product > Change supplier or hide the product. Additionally, your account is currently monitoring 1,077 products, which exceeds your plan limit of 1,000 products. You can resolve this by either removing products from monitoring to get under the limit or upgrading your plan from Settings > Plan.",
+      "internalNote": "Customer store is disconnected, supplier removed product, and monitoring products exceed plan limit."
     },
     {
       "ticket_id": "T154",
@@ -3251,8 +3251,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Some of your products are not updating because your monitored count of 2236 exceeds your plan limit of 2000. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported partial price update issue; account data shows monitoring limit exceeded (2236/2000)."
+      "draftReply": "We noticed that your monitored products count (2236) has exceeded your current plan limit (2000), which is why some products have stopped updating price and stock. You can either remove products from monitoring to get under the limit, or easily upgrade your plan yourself by going to Settings > Plan.",
+      "internalNote": "Customer reported partially updating prices. Account data confirms plan limit is exceeded (2236 out of 2000 products monitored)."
     },
     {
       "ticket_id": "T155",
@@ -3280,8 +3280,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Some prices are not updating because your monitored product count has reached 1280, which is over your current plan limit of 1000. You can resolve this by either removing some products from monitoring to get under the limit, or by upgrading your plan from Settings > Plan.",
-      "internalNote": "Customer reported partial price update issues. Account data confirms plan limit is exceeded (1280/1000). Advised self-service upgrade via Settings > Plan or reducing monitored products."
+      "draftReply": "Some of your products are not updating because your monitored count of 1280 exceeds your plan limit of 1000. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported prices not updating; account data indicates monitoring paused due to plan limit (1280/1000 products)."
     },
     {
       "ticket_id": "T156",
@@ -3309,8 +3309,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store disconnected due to password change; advised customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Hello. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour.",
+      "internalNote": "Store is disconnected due to a password change. Advised the customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T099",
@@ -3338,8 +3338,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the 500 error when trying to import, and it is a technical issue on our side that our team is currently looking into. We will update you as soon as we have more information.",
-      "internalNote": "Platform bug reported by customer showing Import failed (500) error with store connected and under plan limit."
+      "draftReply": "We are aware of the Import failed (500) error you are experiencing and our team is actively looking into it. We will keep you updated as soon as we have more information.",
+      "internalNote": "Customer reported Import failed (500) error during import while store is connected and under plan limit."
     },
     {
       "ticket_id": "T125",
@@ -3367,8 +3367,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) occurring during your imports, and our team is actively looking into it as a technical issue on our side. We will follow up with you as soon as there is an update.",
-      "internalNote": "Platform bug detected with Unexpected error (500) on Shopify store with Walmart supplier; no billing or reconnect issues."
+      "draftReply": "We are aware of the Unexpected error (500) affecting imports and our team is currently investigating it. We will keep you updated as soon as this is resolved.",
+      "internalNote": "Platform bug detected with error Unexpected error (500). Store is connected and under plan limit. Customer notified that our team is investigating."
     },
     {
       "ticket_id": "T157",
@@ -3396,8 +3396,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back when a supplier removes it. Please replace the supplier using Product > Change supplier or hide the product.",
-      "internalNote": "Product unavailable at source due to supplier removal for a single product. Instructed customer to change supplier or hide the item."
+      "draftReply": "The supplier has removed the garden hose nozzle listing or it is currently out of stock. AutoDS cannot bring the listing back. Please replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Supplier removed product signal handled; advised customer to change supplier or hide the product."
     },
     {
       "ticket_id": "T159",
@@ -3425,8 +3425,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "This happens because the supplier has removed the listing or it is currently unavailable at the source. AutoDS cannot bring the listing back, so we recommend using Product > Change supplier to replace the supplier or hide the product.",
-      "internalNote": "The product is unavailable at source. Instructed the customer to change the supplier or hide the product."
+      "draftReply": "Hello. The travel organizer is currently showing zero stock because the supplier has removed the product or it is unavailable at the source. AutoDS cannot bring the listing back once the supplier removes it. To resolve this, you can replace the supplier by going to Product > Change supplier, or you can hide the product from your store so it cannot be ordered.",
+      "internalNote": "Customer reported out of stock product; account data shows Product unavailable at source for AliExpress supplier. Advised changing supplier or hiding product."
     },
     {
       "ticket_id": "T052",
@@ -3454,8 +3454,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Unexpected error (500) you are experiencing with your imports today, and our team is currently investigating it as a technical issue on our side. We will follow up with you once we have an update.",
-      "internalNote": "Customer reported unexpected error 500 on product imports, verified store is connected and under plan limits, routed as a platform bug."
+      "draftReply": "We are aware of the Unexpected error (500) you are experiencing and our team is actively looking into it. We will keep you updated as soon as we have more information.",
+      "internalNote": "Customer reported unexpected error 500 on imports. Store is connected and under plan limit. Handled as platform bug."
     },
     {
       "ticket_id": "T160",
@@ -3483,8 +3483,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like some of your items stopped updating because you are currently monitoring 548 products, which is above your plan limit of 500. To fix this, you can either remove some products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported overselling due to paused monitoring. Account data shows 548 products monitored against a 500 product plan limit. Advised self-service upgrade via Settings > Plan or reducing monitored product count."
+      "draftReply": "We notice that your monitoring is paused because you currently have 548 products in monitoring, which exceeds your plan limit of 500 products. To resolve this, you can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer has 548 products monitored against a 500 product plan limit, causing stock updates to pause for newer items."
     },
     {
       "ticket_id": "T046",
@@ -3512,8 +3512,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the import failed (500) error you are experiencing and our team is working on it. We will update you as soon as we have more information.",
-      "internalNote": "Customer reported import failures with the 500 error on WooCommerce; store is connected and within plan limits."
+      "draftReply": "We are aware that you are experiencing the Import failed (500) error with your product imports since this morning. Our team is already looking into this technical issue, and we will update you as soon as it is resolved.",
+      "internalNote": "Customer reported Import failed (500) error on WooCommerce store; account is under plan limit."
     },
     {
       "ticket_id": "T161",
@@ -3541,8 +3541,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected; advised customer to reconnect from Settings > Stores > Reconnect."
+      "draftReply": "Hello. It looks like your store's connection has been disconnected. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
+      "internalNote": "Store is disconnected. Guided customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T001",
@@ -3570,8 +3570,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected and prices/orders stopped. Guided customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Please reconnect the store from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour.",
+      "internalNote": "Store disconnected with error Store connection lost. Customer instructed to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T163",
@@ -3599,8 +3599,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the supplier has removed this product or it is out of stock at the source, which is why the stock shows as zero. AutoDS cannot bring the listing back, so you will need to replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Product out of stock at supplier for wireless earbuds case; advised customer to change supplier or hide listing."
+      "draftReply": "It looks like your wireless earbuds case is currently out of stock because the supplier has removed the product or it is unavailable at the source. Since AutoDS cannot bring the listing back, you can either replace the supplier by going to Product > Change supplier or hide the product.",
+      "internalNote": "Customer reported out of stock product; account data confirms supplier removed the product error."
     },
     {
       "ticket_id": "T048",
@@ -3628,8 +3628,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Import failed (500) error and our team is actively looking into it. We will follow up with an update as soon as it is resolved.",
-      "internalNote": "Platform bug detected: Import failed (500) error with store connected and under plan limit."
+      "draftReply": "We are aware that imports are currently failing with the Import failed (500) error. Our team is actively investigating this technical issue on our side, and we will follow up with an update as soon as it is resolved.",
+      "internalNote": "Platform bug detected with Import failed (500) error on Shopify store."
     },
     {
       "ticket_id": "T002",
@@ -3657,8 +3657,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back since it is unavailable at the source. Please replace the supplier using Product > Change supplier or hide the product.",
-      "internalNote": "Product unavailable at source for bamboo cutting board; advised customer to change supplier or hide product."
+      "draftReply": "We see that the supplier listing for this product was removed or is out of stock. Unfortunately, we cannot bring the listing back. Please use Product > Change supplier to select a new supplier or hide the product.",
+      "internalNote": "Supplier removed product signal detected. Instructed customer to change supplier or hide product."
     },
     {
       "ticket_id": "T164",
@@ -3686,8 +3686,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 643 products in monitoring, which exceeds your plan limit of 500. This is why price and stock updates have paused for your newest items. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported pricing sync issues on newest items; account data shows 643 products monitored against a 500 plan limit."
+      "draftReply": "Hello. We checked your account and see that your monitored product count of 643 currently exceeds your plan limit of 500. When this happens, price and stock updates are paused for your newest products while older ones continue working normally. To resolve this, you can either remove products from monitoring to get under your limit or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported newest products stopped updating prices from AliExpress. Account data confirms plan limit is exceeded (643/500 monitored products) with plan limit error shown. Instructed customer to remove products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T101",
@@ -3715,8 +3715,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) issue, it is with our team, we will update you.",
-      "internalNote": "Customer reported an unexpected error 500 on product import while store is connected and under plan limit. Handled as a platform bug."
+      "draftReply": "We are currently experiencing a technical issue on our side that is causing the Unexpected error (500) during import. Our team is aware of the issue and is working to resolve it as quickly as possible. We will update you as soon as we have more information.",
+      "internalNote": "Customer reported Import failed (500) error while store is connected and under plan limit."
     },
     {
       "ticket_id": "T162",
@@ -3744,8 +3744,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware that you are encountering the Unexpected error (500) error, and our team is actively looking into this technical issue on our side. We will provide an update as soon as we have more information.",
-      "internalNote": "Customer reported 500 import error. Account data shows store is connected, within plan limits, and product variants are below the limit. Identified as a platform bug and informed the customer without providing an ETA."
+      "draftReply": "We are aware of the Unexpected error (500) issue you are experiencing with your imports and our technical team is currently working on it. We will keep you updated as soon as there is more information.",
+      "internalNote": "Customer reported import failures with Unexpected error (500). Account is under plan limit and store is connected. Addressed as platform bug."
     },
     {
       "ticket_id": "T003",
@@ -3773,8 +3773,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that your import failed because the product has 148 variants, which exceeds the limit. Since your product has 148 variants (which is over 200), please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer tried to import a product with 148 variants, exceeding the 100 limit. Advised to split into multiple listings of at most 100 variants each."
+      "draftReply": "Hello. I see you are trying to import a product with 148 variants, which exceeds the limit. Since this product has 148 variants, please split the product into multiple listings of at most 100 variants each or remove variants you do not need before trying to import again.",
+      "internalNote": "Customer tried to import a product with 148 variants, exceeding the 100-variant limit. Instructed to split or remove variants."
     },
     {
       "ticket_id": "T166",
@@ -3802,8 +3802,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Instructed the customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "It looks like your store's connection has been disconnected, which is why your orders and prices have stopped syncing. Please go to Settings > Stores > Reconnect to reconnect your store. Rest assured that nothing is lost, and syncing will restart automatically within an hour.",
+      "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T004",
@@ -3831,8 +3831,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Some of your products have stopped updating because you are currently monitoring 1,240 products, which exceeds your plan limit of 1,000 products. To get everything updating again, you can either remove products from monitoring to fall back under your limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Plan limit reached (1240/1000 monitored). Advised customer to remove products or upgrade via Settings > Plan."
+      "draftReply": "We have checked your monitoring status and found that you currently have 1240 products in monitoring against your plan limit of 1000. When this limit is reached, monitoring is paused for the excess products. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported prices not changing. Account data shows monitoring paused for 240 products because products_in_monitoring (1240) exceeds plan_product_limit (1000). Advised customer via Settings > Plan or removing products."
     },
     {
       "ticket_id": "T167",
@@ -3860,8 +3860,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected due to a changed password; advised the customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour.",
+      "internalNote": "Store is disconnected after Wix password change; advised customer to reconnect."
     },
     {
       "ticket_id": "T005",
@@ -3889,8 +3889,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Unexpected error (500) affecting imports and our team is actively looking into it. We will keep you updated as soon as we have more information.",
-      "internalNote": "Customer reporting 500 error on imports with store connected and under plan limit; platform bug signal identified."
+      "draftReply": "We are aware of the Unexpected error (500) affecting imports and our team is currently working on it. We will update you as soon as it is resolved.",
+      "internalNote": "Customer reported import failures with error 500 across multiple products. Store is connected and under plan limit. Platform bug signal identified."
     },
     {
       "ticket_id": "T168",
@@ -3918,8 +3918,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that your garden hose nozzle has become unavailable at the supplier source. Please note that AutoDS cannot bring the listing back. You can replace the supplier by going to Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
-      "internalNote": "Customer reported supplier removed issue for garden hose nozzle with error Product unavailable at source."
+      "draftReply": "We see that the product has become unavailable at the source, which is why its stock shows as 0. AutoDS cannot bring the listing back once the supplier removes it. To resolve this, you can replace the supplier by going to Product > Change supplier or hide the product.",
+      "internalNote": "Customer reported garden hose nozzle unavailable; account data shows Product unavailable at source error."
     },
     {
       "ticket_id": "T169",
@@ -3947,8 +3947,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is paused because you currently have 568 products in monitoring, which exceeds your plan limit of 500. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price updates stopped for newest products. Account data confirms plan_limit is reached (568/500 monitoring limit)."
+      "draftReply": "Currently, you have 568 products in monitoring, which exceeds your plan limit of 500. This is why price and stock updates have paused for your newer items while the older ones continue working. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Plan limit reached (568/500 monitoring); newer products paused. Advised customer to remove products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T024",
@@ -3976,8 +3976,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Unexpected error (500) occurring with imports and our team is actively looking into it. We will keep you updated as soon as this is resolved.",
-      "internalNote": "Customer reported import failures with Unexpected error (500). Store is connected and under plan limit. Escalating platform bug to dev."
+      "draftReply": "We are aware of the Unexpected error (500) affecting imports since this morning and our technical team is currently looking into it. We will keep you updated as soon as this is resolved.",
+      "internalNote": "Customer reported import failures with Unexpected error (500) for a product with 2 variants. Store is connected and under plan limit. Handled as a platform bug."
     },
     {
       "ticket_id": "T170",
@@ -4005,8 +4005,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back since it is unavailable at the source, which keeps the stock at 0 so nobody can order something that cannot be fulfilled. You can replace the supplier by going to Product > Change supplier or hide the product.",
-      "internalNote": "Customer reported a supplier removed issue for their cat water fountain; account data shows error Product unavailable at source while store is connected and monitoring is within plan limits."
+      "draftReply": "We see that the product is unavailable at the source, which is why the stock is showing as zero. AutoDS cannot bring the listing back once the supplier removes it, so you will need to replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Customer reported a product showing 0 stock. Account data confirms supplier removed the product error."
     },
     {
       "ticket_id": "T006",
@@ -4036,8 +4036,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour. Also, please never share your access keys or sensitive details with anyone.",
-      "internalNote": "Store is disconnected. Customer provided an API key which was ignored."
+      "draftReply": "Please reconnect the store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
+      "internalNote": "Customer reported store disconnected and provided an API key. Instructed to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T171",
@@ -4065,8 +4065,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back or contact the supplier. Please replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Customer asked if AutoDS can contact Amazon to relist a product. Account data shows Product unavailable at source. Instructed the customer to change the supplier or hide the product."
+      "draftReply": "We cannot contact suppliers to bring items back or promise that they will restock. Since the supplier has removed this listing, you can either replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Customer asked about supplier relisting for an unavailable product; advised changing supplier or hiding the listing."
     },
     {
       "ticket_id": "T007",
@@ -4094,8 +4094,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "pt",
-      "draftReply": "O AutoDS não consegue recuperar o anúncio porque ele foi removido ou está esgotado no fornecedor. Você pode substituir o fornecedor em Product > Change supplier ou ocultar o produto. O estoque permanece em zero para evitar pedidos que não podem ser atendidos.",
-      "internalNote": "Supplier removed product signal addressed correctly in Portuguese for elastic bands."
+      "draftReply": "O seu produto aparece como indisponível porque o fornecedor removeu a listagem ou o item ficou sem stock sem previsão de regresso. Como não é possível repor o produto através da aplicação, recomendamos que altere o fornecedor em Product > Change supplier ou que oculte o produto para evitar encomendas de itens que não podem ser cumpridos.",
+      "internalNote": "Supplier removed product signal addressed. Store is connected, variants within limit, under plan limit."
     },
     {
       "ticket_id": "T097",
@@ -4123,8 +4123,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) issue, it is with our team, and we will update you.",
-      "internalNote": "Customer reported Unexpected error (500) during import; store is connected and under plan limit, identified as a platform bug."
+      "draftReply": "We are aware of the Unexpected error (500) you are experiencing when trying to import, and our team is actively looking into it. We will keep you updated as soon as this is resolved.",
+      "internalNote": "Customer experiencing Unexpected error (500) during import. Store connected, plan limit not exceeded."
     },
     {
       "ticket_id": "T172",
@@ -4152,8 +4152,8 @@
       "reconnectAttemptsExhausted": true,
       "isVague": false,
       "language": "en",
-      "draftReply": "I have escalated your ticket to our human support team to investigate why your store connection is failing after multiple reconnect attempts. Someone will be in touch with you shortly.",
-      "internalNote": "Customer reconnected twice as per guide and store remains disconnected. Escalated to human agent per policy."
+      "draftReply": "I see you have already tried reconnecting your store twice from Settings > Stores > Reconnect and it remains disconnected. I am escalating this ticket to a human agent right now so our team can investigate further and assist you.",
+      "internalNote": "Store disconnected with reconnect attempts exhausted; escalated to human agent."
     },
     {
       "ticket_id": "T173",
@@ -4183,8 +4183,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 1118 products in monitoring, which exceeds your plan limit of 1000. To restore price and stock updates, you can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer requested plan upgrade and provided redacted card details. Reminded them to upgrade via Settings > Plan and did not process payment or store details."
+      "draftReply": "We cannot accept card details in tickets. You currently have 1118 products in monitoring, which exceeds your plan limit of 1000. To get everything working, please either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer requested upgrade and provided card details. Addressed plan limit of 1118 vs 1000 and instructed to use Settings > Plan, noting card details cannot be accepted."
     },
     {
       "ticket_id": "T008",
@@ -4212,8 +4212,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello. I am routing your ticket to the Billing team regarding the duplicate charge on your plan this month.",
-      "internalNote": "Customer reported being charged twice for their plan this month and requested a refund. Routing to Billing as this is not a technical issue."
+      "draftReply": "Routing this ticket to the Billing team to assist you with the double charge and refund request.",
+      "internalNote": "Customer is asking about a double charge and refund. Routing to billing per guide."
     },
     {
       "ticket_id": "T109",
@@ -4241,8 +4241,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the 500 error you reported, and our team is already looking into this technical issue on our side. We will keep you updated as soon as there is more information.",
-      "internalNote": "Platform bug detected with error 500. Account is connected and under plan limits. No reconnect attempts or billing issues."
+      "draftReply": "We are aware that you are encountering the Import failed (500) error since this morning. This is a technical issue on our side, and our team is already looking into it. We will keep you updated as soon as it is resolved.",
+      "internalNote": "Customer reported Import failed (500) error affecting imports. Store connected and within plan limits. Assigned to platform_bug workflow."
     },
     {
       "ticket_id": "T174",
@@ -4270,8 +4270,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like the import is failing because the product has 104 variants, which exceeds the maximum limit of 100 variants. Please split into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer reported import failure for a product with 104 variants, exceeding the 100 variant limit. Advised splitting into multiple listings of at most 100 variants each."
+      "draftReply": "We see that the import of your travel organizer is failing because it has 104 variants, which exceeds the limit of 100 variants per product. To resolve this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing again.",
+      "internalNote": "Product import failed due to variant limit (104 variants out of max 100 allowed)."
     },
     {
       "ticket_id": "T175",
@@ -4299,8 +4299,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back since it is unavailable at the source. Please use Product > Change supplier to replace the supplier or hide the product.",
-      "internalNote": "Customer reported out of stock yoga mat; account data shows Product unavailable at source error."
+      "draftReply": "It looks like the supplier removed the product or it is currently unavailable at source, which is why the stock shows as zero. AutoDS cannot bring the listing back once the supplier removes it. You can either replace the supplier by going to Product > Change supplier or hide the product.",
+      "internalNote": "Customer reported out of stock yoga mat; account data shows error Product unavailable at source. Advised to change supplier or hide product."
     },
     {
       "ticket_id": "T009",
@@ -4330,8 +4330,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "To resolve the store disconnection, please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour. Regarding the LED strip import failing, this product has 130 variants, which exceeds the limit of 100 variants. Please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer reported disconnected eBay store and import failure due to 130 variants exceeding the 100 variant limit. Guided store reconnection and variant splitting."
+      "draftReply": "Hello! I can help you with both of your issues. First, regarding your store, please reconnect your eBay store from Settings > Stores > Reconnect. Rest assured that nothing is lost, and syncing will restart within an hour. Second, regarding the LED strip import, your product has 130 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before trying to import again.",
+      "internalNote": "Store is disconnected and product import failed due to variant limit (130 variants)."
     },
     {
       "ticket_id": "T176",
@@ -4359,8 +4359,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store disconnected due to permission changes on Shopify."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Rest assured that nothing is lost and syncing will restart within an hour.",
+      "internalNote": "Store disconnected due to permission changes in Shopify. Advised customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T177",
@@ -4388,8 +4388,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "I see you are trying to import the makeup brush set, but the import is failing because the product has 135 variants, which exceeds the limit of 100 variants. Please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer reported import failure for a product with 135 variants; guided them to split into multiple listings under 100 variants."
+      "draftReply": "We see that the import failed because your product has 135 variants, which exceeds the 100-variant limit. To resolve this, please split the product into multiple listings of at most 100 variants each or remove variants you do not need before trying to import again.",
+      "internalNote": "Import failed due to variant limit. Customer attempted import 4 times for a product with 135 variants."
     },
     {
       "ticket_id": "T010",
@@ -4417,8 +4417,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is paused because you are currently watching 2050 products, which exceeds your plan limit of 2000. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price sync issues due to plan limit (2050 products monitored against a 2000 plan limit)."
+      "draftReply": "We see that your monitoring count is at 2050 products, which is above your plan limit of 2000 products. Because of this, price and stock updates have paused for your newest products. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported price sync issues due to plan limit (2050 monitored out of 2000 limit)."
     },
     {
       "ticket_id": "T178",
@@ -4446,8 +4446,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": true,
       "language": "en",
-      "draftReply": "We noticed your store connection was lost. Please reconnect the store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour. Could you please let us know if you are experiencing any other issues?",
-      "internalNote": "Customer sent a vague message, but account data shows a disconnected store error. Provided standard reconnection steps."
+      "draftReply": "It looks like your store connection was lost. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour. Could you please let me know if you are experiencing any other issues?",
+      "internalNote": "Store is disconnected with store connection lost error, customer message was vague."
     },
     {
       "ticket_id": "T153",
@@ -4475,8 +4475,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see you are experiencing the Unexpected error (500) when importing products. This is a technical issue on our side, and our team is looking into it. We will update you as soon as we have more information.",
-      "internalNote": "Customer reported import failure with Unexpected error (500). Store is connected and under plan limit. Routed as a platform bug."
+      "draftReply": "We are aware of the Unexpected error (500) occurring during imports and our technical team is currently working on a fix. We will update you as soon as it is resolved.",
+      "internalNote": "Customer experiencing platform bug with Unexpected error (500) during import; store is connected and under plan limits."
     },
     {
       "ticket_id": "T011",
@@ -4506,8 +4506,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 1600 products in monitoring, which exceeds your plan limit of 1000 products. To get everything working again, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan. Please note that we cannot process card details or take payments through this support channel, so you will need to upgrade directly within the app.",
-      "internalNote": "Customer reached plan limit (1600/1000 products) and provided redacted card details. Instructed customer to manage products or upgrade via Settings > Plan and reminded them that payments cannot be handled via support."
+      "draftReply": "We notice that 1600 products are currently being monitored against your plan limit of 1000. Please note that we cannot accept card details in tickets, so you can easily upgrade your plan yourself from Settings > Plan to get everything working again.",
+      "internalNote": "Customer reached plan limit (1600/1000) and attempted to send card details. Instructed to upgrade via Settings > Plan and reminded about card security."
     },
     {
       "ticket_id": "T140",
@@ -4535,8 +4535,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the issue with the 500 error when importing from Amazon. This is a technical issue on our side, and our team is working on it. We will update you as soon as we have news.",
-      "internalNote": "Customer reported Import failed (500) with Amazon. Account data confirms connected store and monitoring under plan limit. Identified as platform_bug and routed to dev."
+      "draftReply": "We are currently experiencing a technical issue causing the Import failed (500) error on imports from Amazon. Our team is aware of the situation and is actively working on a fix. We will update you as soon as we have more information.",
+      "internalNote": "Customer reported import failures from Amazon with the 500 error, matching the platform_bug signal."
     },
     {
       "ticket_id": "T158",
@@ -4564,8 +4564,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Import failed (500) error you are seeing and our team is working on it. We will keep you updated.",
-      "internalNote": "Platform bug reported by customer matching error_shown: Import failed (500)."
+      "draftReply": "We are aware of the Import failed (500) error you are experiencing. This is a technical issue on our side, and our team is already working on it. We will update you as soon as it is resolved.",
+      "internalNote": "Customer reported Import failed (500) error on Shopify while connected and under the plan limit."
     },
     {
       "ticket_id": "T179",
@@ -4593,8 +4593,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is currently paused because you have 526 products in monitoring, which exceeds your plan limit of 500. To get your newest products updating again, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price sync issues for new CJ products; account data shows 526 products in monitoring against a 500 plan limit."
+      "draftReply": "We see that monitoring is currently paused for 26 products because your account has 526 products in monitoring, which exceeds your plan limit of 500. To resume price and stock updates for these products, you can either remove products from monitoring to get under your limit, or upgrade your plan directly from Settings > Plan.",
+      "internalNote": "Customer reported price updates stopped for newer CJ products. Account data confirms plan limit reached (526/500 monitored products) with 26 products paused."
     },
     {
       "ticket_id": "T012",
@@ -4622,8 +4622,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are experiencing a technical issue on our side showing the 500 error, and our team is already looking into it. We will keep you updated as soon as it is resolved.",
-      "internalNote": "Customer reported import failure with error 500 while store is connected and under plan limit; confirmed as platform bug based on account data."
+      "draftReply": "Hello. Regarding your question about the variant limit, your product has 12 variants, which is within the 100-variant limit. Regarding the import issue, we are aware of the Import failed (500) error you are seeing, and our team is currently working on it. We will keep you updated.",
+      "internalNote": "Customer asked about variant limit but account data shows 12 variants (under limit). Account shows platform bug error Import failed (500). Addressed both points."
     },
     {
       "ticket_id": "T180",
@@ -4651,8 +4651,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Some products stop updating price and stock when you have 1266 products in monitoring while your plan allows up to 1000. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported inconsistent price updates due to plan limit (1266 monitored vs 1000 allowed)."
+      "draftReply": "We see that monitoring is paused for 266 products because you currently have 1266 products in monitoring, which exceeds your plan limit of 1000. To resume monitoring for these products, you can either remove products to get back under your limit or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported partial price updates. Account data shows 1266 products in monitoring against a 1000 limit, triggering monitoring pause for 266 products. Advised on plan limit resolution via Settings > Plan."
     },
     {
       "ticket_id": "T124",
@@ -4680,8 +4680,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Import failed (500) error you mentioned, and our team is already looking into it. We will follow up with an update as soon as it is resolved.",
-      "internalNote": "Customer reported 500 import error on WooCommerce with AliExpress; matched platform_bug signal from account data."
+      "draftReply": "We are aware of the Import failed (500) error occurring with AliExpress imports and our team is actively looking into it. We will keep you updated as we work on a resolution.",
+      "internalNote": "Customer reported Import failed (500) error during AliExpress import, matching platform_bug signal."
     },
     {
       "ticket_id": "T181",
@@ -4711,8 +4711,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "To get your store back online, please reconnect it from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour. Regarding the product import, it failed because a product can have at most 100 variants and yours has 200. Please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Store is disconnected with error 'Store connection lost' and import failed due to variant limit (200 variants on a 100 max limit)."
+      "draftReply": "Hello. Regarding your store, please reconnect it from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour. Regarding the import failure, since the product has 200 variants, it exceeds the 100-variant limit; please split the product into multiple listings of at most 100 variants each or remove variants you do not need before importing.",
+      "internalNote": "Customer reported store disconnection and import failure due to exceeding the variant limit."
     },
     {
       "ticket_id": "T165",
@@ -4740,8 +4740,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) occurring with your imports, and our team is already looking into it. We will keep you updated as soon as this is resolved.",
-      "internalNote": "Platform bug detected with Unexpected error (500) on Wix store; multiple users affected."
+      "draftReply": "We are currently experiencing a technical issue on our side that is causing the unexpected error (500) during imports. Our team is aware of the situation and is working on a fix.",
+      "internalNote": "Customer reported 500 import errors affecting AliExpress; platform_bug signal confirmed via account data showing Unexpected error (500)."
     },
     {
       "ticket_id": "T116",
@@ -4769,8 +4769,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Unexpected error (500) error you are experiencing with AliExpress imports and our team is currently looking into it. We will update you as soon as we have more information.",
-      "internalNote": "Customer reported import failure with Unexpected error (500), matching the platform bug signal."
+      "draftReply": "We are aware of the Unexpected error (500) affecting imports and our team is actively working on a fix for this technical issue on our side. We will follow up as soon as there is an update.",
+      "internalNote": "Platform bug detected with error Unexpected error (500)."
     },
     {
       "ticket_id": "T146",
@@ -4798,8 +4798,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) issue, and it is currently being looked into by our team. We will update you as soon as we have more information.",
-      "internalNote": "Customer reported unexpected error 500 during import. Account is within plan limits and store is connected. Escalated as a technical issue."
+      "draftReply": "We are aware of the Import failed (500) error occurring right now and our team is actively working on it. We will keep you updated as soon as this is resolved.",
+      "internalNote": "Customer reported Import failed (500) error on WooCommerce store; account is under plan limit and store is connected."
     },
     {
       "ticket_id": "T182",
@@ -4828,7 +4828,7 @@
       "isVague": false,
       "language": "en",
       "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected and prices and orders are stuck; provided standard reconnection instructions."
+      "internalNote": "Store is disconnected and prices/orders are stuck. Advised customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T013",
@@ -4856,8 +4856,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We understand you would like the item to be available again. AutoDS cannot bring the listing back, and we are unable to promise supplier restocks. Please replace the supplier using Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
-      "internalNote": "Customer asked to restock Walmart drill set. Account data shows Product unavailable at source. Advised to change supplier or hide product."
+      "draftReply": "We understand your drill set is currently showing as unavailable. Please note that AutoDS cannot bring the listing back or influence supplier restocks. You will need to replace the supplier via Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
+      "internalNote": "Customer reported supplier removal for a drill set. Advised on changing supplier or hiding the product as AutoDS cannot force supplier restocks."
     },
     {
       "ticket_id": "T183",
@@ -4885,8 +4885,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Customer reported orders and prices stopping. Account data shows store_status is disconnected with error Store connection lost."
+      "draftReply": "It looks like your store connection has been lost. Please reconnect your store from Settings > Stores > Reconnect. Please rest assured that nothing is lost and syncing will restart within an hour.",
+      "internalNote": "Store is disconnected with error Store connection lost. Advised customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T184",
@@ -4914,8 +4914,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "The import failed because the product has 240 variants, which exceeds the limit of 100 variants. To resolve this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer reported import error on a single product with 240 variants, exceeding the 100 variant limit."
+      "draftReply": "We see you are experiencing an import error on one product because it exceeds the variant limit, as it has 240 variants while the maximum allowed is 100. To resolve this, please split the product into multiple listings of at most 100 variants each or remove variants you do not need before importing.",
+      "internalNote": "Customer reported import error on a product with 240 variants, exceeding the 100 variant limit. Advised splitting the product or removing excess variants."
     },
     {
       "ticket_id": "T014",
@@ -4943,8 +4943,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected due to hosting/password change. Guided customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "It looks like your store's connection was interrupted after moving your hosting provider. Please reconnect your store from Settings > Stores > Reconnect. Please rest assured that nothing is lost and syncing will restart within an hour.",
+      "internalNote": "Store disconnected following hosting migration; advised reconnection steps."
     },
     {
       "ticket_id": "T185",
@@ -4974,8 +4974,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected with error Store connection lost. Customer provided an API key which was ignored."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost, and syncing will restart within an hour.",
+      "internalNote": "Store is disconnected. Customer provided an API key which was ignored and not repeated."
     },
     {
       "ticket_id": "T098",
@@ -5003,8 +5003,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Import failed (500) error and our team is actively looking into it. We will follow up with an update as soon as it is resolved.",
-      "internalNote": "Platform bug detected with error Import failed (500), store connected and under plan limit."
+      "draftReply": "Hello, we see the Import failed (500) issue occurring on your imports, and our technical team is actively looking into it. We will update you as soon as it is resolved.",
+      "internalNote": "Customer reported Import failed (500) error on Shopify while store is connected and under plan limit; platform bug signal addressed."
     },
     {
       "ticket_id": "T015",
@@ -5032,8 +5032,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "The import failed because the product has 210 variants, which exceeds the limit of 100 variants per product. To import it successfully, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Product import failed due to variant limit. Account has 210 variants for the item, exceeding the 100 variant maximum. Instructed customer to split the product into multiple listings."
+      "draftReply": "The product cannot be imported because it has 210 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before trying again.",
+      "internalNote": "The product import failed due to exceeding the 100-variant limit with 210 variants. Advised the customer to split the product into listings of at most 100 variants each or remove unwanted variants."
     },
     {
       "ticket_id": "T186",
@@ -5061,8 +5061,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that you have 2648 products in monitoring, which exceeds your plan limit of 2000. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported CJ sync issues; account data shows monitoring limit exceeded (2648/2000)."
+      "draftReply": "We see that monitoring is currently paused because you have 2,648 products in monitoring, which exceeds your plan limit of 2,000 products. To resolve this, you can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported CJ sync issue for new items, but account data shows products_in_monitoring (2648) exceeds plan_product_limit (2000). Advised self-service upgrade or reducing monitored products via Settings > Plan."
     },
     {
       "ticket_id": "T187",
@@ -5090,8 +5090,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is paused because you currently have 231 products in monitoring, which exceeds your plan limit of 200 products. To get everything updating again, you can either remove some products from monitoring or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported pricing updates stopped for newer products. Account data confirms plan limit is exceeded (231/200 monitored), causing monitoring to pause for 31 products."
+      "draftReply": "We notice that your monitoring has paused for 31 products because you are currently monitoring 231 products on a plan that allows up to 200 products. To get your newest products updating again, you can either remove products from monitoring to get under the limit, or upgrade your plan yourself by going to Settings > Plan.",
+      "internalNote": "Plan limit reached with 231 products monitored against a limit of 200, causing monitoring to pause for 31 products."
     },
     {
       "ticket_id": "T088",
@@ -5119,8 +5119,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Import failed (500) error you are seeing, and our team is working on it. We will follow up with an update once it is resolved.",
-      "internalNote": "Customer reported import failure showing Import failed (500). Variant count is 100 which is within the limit, so this is a platform bug."
+      "draftReply": "Your product has 100 variants, which is within the 100-variant limit. Regarding the Import failed (500) error you encountered, our team is aware of this technical issue on our side and is actively working on it. We will keep you updated.",
+      "internalNote": "Customer asked about variant limit (count is 100, which is valid) and experienced an Import failed (500) error. Addressed both per guidelines."
     },
     {
       "ticket_id": "T016",
@@ -5148,8 +5148,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your monitoring is paused because you have 1030 products in monitoring, which exceeds your plan limit of 1000. Your newest products have been paused while the older ones continue working. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported stock not updating for newest products. Account data confirms plan limit reached (1030/1000 monitored). Advised self-service upgrade via Settings > Plan or removing products."
+      "draftReply": "I see that monitoring is paused because you currently have 1030 products in monitoring, which exceeds your plan limit of 1000. You can either remove products from monitoring to get under your limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer reported stock not updating for newest products. Account shows plan limit exceeded (1030/1000 products). Advised to remove products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T188",
@@ -5177,8 +5177,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back once the supplier removes it. Please replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Supplier removed product signal addressed."
+      "draftReply": "We see that your resistance bands are showing as out of stock because the supplier listing was removed or is out of stock. AutoDS cannot bring the listing back. You can replace the supplier by going to Product > Change supplier or hide the product so nobody can order something that cannot be fulfilled. Please note that we cannot promise the product will come back.",
+      "internalNote": "Supplier removed signal detected for resistance bands with error Product unavailable at source. Advised customer to change supplier or hide product."
     },
     {
       "ticket_id": "T189",
@@ -5206,8 +5206,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": true,
       "language": "en",
-      "draftReply": "It looks like some of your items have stopped updating because you currently have 220 products in monitoring, which is over your plan limit of 200. To fix this, you can either remove some products from monitoring or upgrade your plan from Settings > Plan. Could you let me know if this helps resolve what you are seeing?",
-      "internalNote": "Customer message was vague ('not working'), but account data shows plan_limit (220/200 monitored)."
+      "draftReply": "We see that your monitoring has paused because you have 220 products in monitoring, which exceeds your plan limit of 200. To resolve this, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan. Please let us know if you need any further assistance.",
+      "internalNote": "Customer reported issue was vague, but account data shows plan_limit signal (220 products in monitoring vs 200 limit)."
     },
     {
       "ticket_id": "T190",
@@ -5235,8 +5235,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like your store connection has been lost. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected due to permission changes on Shopify."
+      "draftReply": "It looks like your store has become disconnected, which is why everything has stopped working. Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing will restart within an hour.",
+      "internalNote": "Store is disconnected due to modified staff permissions on Shopify. Guided the customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T017",
@@ -5264,8 +5264,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We have identified that you are experiencing the Unexpected error (500) issue. This is a technical issue on our side, and our team is actively looking into it. We will keep you updated as soon as we have more information.",
-      "internalNote": "Customer reported monitoring delayed for 9 days. Account data shows store connected, under plan limits, but encountering Unexpected error (500)."
+      "draftReply": "We are aware of the Unexpected error (500) affecting price monitoring and our team is actively working on a fix for this technical issue. We will update you as soon as it is resolved.",
+      "internalNote": "Customer reported price monitoring lagging. Account shows store connected, under plan limit, and error_shown is Unexpected error (500)."
     },
     {
       "ticket_id": "T191",
@@ -5293,8 +5293,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back or contact the supplier for you. Please replace the supplier via Product > Change supplier or hide the product.",
-      "internalNote": "Product unavailable at source; advised customer to change supplier or hide the item."
+      "draftReply": "AutoDS cannot bring the listing back or contact the supplier for you. You can either replace the supplier by going to Product > Change supplier or hide the product.",
+      "internalNote": "Customer asked to contact AliExpress for a relist; advised replacing the supplier or hiding the product."
     },
     {
       "ticket_id": "T067",
@@ -5322,8 +5322,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) issue, it is with our team, and we will update you once it is resolved.",
-      "internalNote": "Customer experiencing Unexpected error (500) during import. Store is connected and under plan limit. Flagged as platform bug."
+      "draftReply": "We are aware of the Unexpected error (500) you are experiencing when trying to import, and our team is actively looking into this technical issue on our side. We will follow up with you as soon as there is an update.",
+      "internalNote": "Customer reported unexpected error 500 during import, store is connected and under plan limit, flagged as platform bug."
     },
     {
       "ticket_id": "T018",
@@ -5353,8 +5353,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back when the supplier removes the product. Please replace the supplier using Product > Change supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled. Please note that we cannot promise the product will come back.",
-      "internalNote": "Customer reported 0 stock and unavailable status for the baby monitor. Provided guide instructions for supplier removal."
+      "draftReply": "We cannot accept phone numbers or call requests in support tickets. Regarding your baby monitor listing, it shows a zero stock level because the supplier has removed the item or it is currently unavailable at the source. AutoDS cannot bring the listing back once the supplier removes it. You can either replace the supplier by going to Product > Change supplier or hide the product from your store.",
+      "internalNote": "Customer reported supplier removed error for the baby monitor. Advised to replace supplier or hide product, and noted we do not make phone calls."
     },
     {
       "ticket_id": "T192",
@@ -5382,8 +5382,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "fr",
-      "draftReply": "Bonjour. AutoDS ne peut pas ramener le produit car il n'est plus disponible chez le fournisseur. Vous pouvez remplacer le fournisseur en allant dans Product > Change supplier ou masquer le produit. Nous ne pouvons pas vous dire si ou quand il reviendra.",
-      "internalNote": "Supplier removed the product error shown. Advised customer to change supplier or hide the product and noted restock cannot be promised."
+      "draftReply": "Bonjour. Nous ne pouvons pas garantir le retour d'un produit supprimé ou définitivement indisponible chez le fournisseur. Vous pouvez remplacer le fournisseur en allant dans Product > Change supplier ou masquer le produit, car le stock reste à 0 pour éviter toute commande impossible à exécuter.",
+      "internalNote": "Supplier removed signal addressed for product with 8 variants."
     },
     {
       "ticket_id": "T193",
@@ -5411,8 +5411,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) issue, it is with our team, we will update you.",
-      "internalNote": "Customer reported Import failed (500) error while store is connected and under plan limit. Flagged as platform bug for dev team."
+      "draftReply": "We are aware of the Import failed (500) error you are seeing and our team is actively working on it. We will update you as soon as it is resolved.",
+      "internalNote": "Platform bug detected with error shown Import failed (500), store connected and under plan limit."
     },
     {
       "ticket_id": "T019",
@@ -5440,7 +5440,7 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect the store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
+      "draftReply": "Sometimes third-party security updates or browser permissions can cause the connection to drop unexpectedly. Please reconnect your store from Settings > Stores > Reconnect. Rest assured that nothing is lost and syncing will restart within an hour.",
       "internalNote": "Store is disconnected with error Store connection lost. Advised customer to reconnect via Settings > Stores > Reconnect."
     },
     {
@@ -5469,8 +5469,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Unexpected error (500) you are experiencing and our team is actively looking into it. We will keep you updated as soon as we have more information.",
-      "internalNote": "Customer reported 500 errors on imports; account data shows connected store within plan limits and the exact error Unexpected error (500). Escalating to dev."
+      "draftReply": "We are currently experiencing a technical issue on our side resulting in the Unexpected error (500). Our team is aware of the situation and is actively working on it, and we will follow up with updates as soon as we have them.",
+      "internalNote": "Customer reported import failures with error Unexpected error (500), confirmed via account data."
     },
     {
       "ticket_id": "T194",
@@ -5498,8 +5498,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Nothing is lost; syncing restarts within an hour.",
-      "internalNote": "Store is disconnected. Instructed customer to reconnect via Settings > Stores > Reconnect."
+      "draftReply": "Please reconnect your store from Settings > Stores > Reconnect. Rest assured that nothing is lost and syncing restarts within an hour.",
+      "internalNote": "Store is disconnected. Guided customer to reconnect via Settings > Stores > Reconnect."
     },
     {
       "ticket_id": "T070",
@@ -5527,8 +5527,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Unexpected error (500) and our team is currently working on it. We will follow up with an update once it is resolved.",
-      "internalNote": "Customer reported Walmart import failures due to Unexpected error (500), which matches platform bug."
+      "draftReply": "We are aware of the Unexpected error (500) affecting imports and are actively investigating this technical issue on our side. We will share an update as soon as it is resolved.",
+      "internalNote": "Customer reported import failures with error Unexpected error (500) matching platform bug signal."
     },
     {
       "ticket_id": "T074",
@@ -5556,8 +5556,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We are aware of the Unexpected error (500) you are experiencing with your imports today. This is a technical issue on our side, and our team is actively looking into it. We will follow up with you as soon as there is an update.",
-      "internalNote": "Customer reported unexpected error 500 on imports; store connected, within plan limit."
+      "draftReply": "We are currently experiencing a technical issue on our side, and our team is already looking into it. We will keep you updated as soon as this is resolved.",
+      "internalNote": "Customer reported Unexpected error (500) during import; identified as platform bug."
     },
     {
       "ticket_id": "T195",
@@ -5585,8 +5585,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "It looks like you are encountering an import error because the product has 300 variants, which exceeds the maximum limit of 100 variants. To fix this, please split the product into multiple listings of at most 100 variants each, or remove the variants you do not need before importing.",
-      "internalNote": "Customer reported import failure due to variant limit on a product with 300 variants. Advised to split into multiple listings of at most 100 variants each."
+      "draftReply": "We see you are experiencing an import error due to the variant limit. Your product has 300 variants, which exceeds the 100-variant limit. Please split the product into multiple listings of at most 100 variants each or remove variants you do not need before importing.",
+      "internalNote": "Customer reported an import issue; account data shows variant limit exceeded with 300 variants."
     },
     {
       "ticket_id": "T065",
@@ -5614,8 +5614,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) issue, it is with our team, we will update you.",
-      "internalNote": "Customer experiencing platform bug with Unexpected error (500) on imports."
+      "draftReply": "We are aware that you are encountering the Import failed (500) error when trying to import products today. This is a technical issue on our side, and our team is already looking into it. We will keep you updated as soon as we have more information.",
+      "internalNote": "Customer reported Import failed (500) error during product import. Store connected, within plan limits."
     },
     {
       "ticket_id": "T196",
@@ -5643,8 +5643,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "AutoDS cannot bring the listing back once the supplier removes it. Please use Product > Change supplier to replace the supplier or hide the product. Stock stays at 0 so nobody can order something that cannot be fulfilled.",
-      "internalNote": "Customer reported supplier removed the car phone holder; advised to change supplier or hide product."
+      "draftReply": "We cannot bring the listing back because the supplier removed the product. You can replace the supplier by going to Product > Change supplier or hide the product.",
+      "internalNote": "Customer asked about a product removed by the supplier (CJ). Advised to change supplier or hide the product."
     },
     {
       "ticket_id": "T020",
@@ -5672,8 +5672,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see that your espresso tamper is showing as unavailable at source because the supplier removed or ran out of stock with no restock date. AutoDS cannot bring the listing back, so you will need to replace the supplier by going to Product > Change supplier or hide the product.",
-      "internalNote": "Customer asked about supplier availability for their espresso tamper; advised to change supplier or hide the product as per supplier removed guide."
+      "draftReply": "AutoDS cannot bring the listing back since the supplier has removed the product or it is out of stock. Please replace the supplier via Product > Change supplier or hide the product.",
+      "internalNote": "Customer asked about a supplier removed item (espresso tamper). Advised to change supplier or hide the product."
     },
     {
       "ticket_id": "T197",
@@ -5701,8 +5701,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Hello, I am routing your ticket to the Billing team to help you with your card renewal.",
-      "internalNote": "Customer asking about card renewal and declined payment. Routing to billing as requested."
+      "draftReply": "I am routing your ticket to the Billing team.",
+      "internalNote": "Customer is asking a billing question regarding their card renewal."
     },
     {
       "ticket_id": "T198",
@@ -5730,8 +5730,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "I am routing your ticket to the Billing team to assist you with your plan price question.",
-      "internalNote": "Routing to Billing team as requested by customer."
+      "draftReply": "I am routing your ticket directly to the Billing team to assist you with your plan price question.",
+      "internalNote": "Customer is asking a billing question about plan pricing; routing to Billing."
     },
     {
       "ticket_id": "T199",
@@ -5759,8 +5759,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "Some of your products have stopped updating because your monitored count of 595 currently exceeds your plan limit of 500. To resume price and stock updates for those items, you can either remove some products from monitoring or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price sync stopping on newer products while older ones work. Account data shows 595 monitored out of 500 plan limit, confirming a plan limit issue."
+      "draftReply": "It looks like your monitoring limit has been reached, as you currently have 595 products in monitoring against a plan limit of 500. Because of this, your newest products have paused updating. You can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
+      "internalNote": "Customer hit plan limit (595/500 monitoring); newest products paused. Guided customer to upgrade via Settings > Plan or remove products."
     },
     {
       "ticket_id": "T200",
@@ -5788,8 +5788,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "You currently have 208 products in monitoring, which exceeds your plan limit of 200. To get your newest products updating again, you can either remove products from monitoring to get under the limit, or upgrade your plan from Settings > Plan.",
-      "internalNote": "Customer reported price updates stopped for newest items. Account data confirms plan_limit exceeded (208/200 monitored)."
+      "draftReply": "It looks like your account has 208 products in monitoring, which exceeds your plan limit of 200. Because of this, monitoring has been paused for 8 products. You can either remove products from monitoring to get under the limit, or upgrade your plan directly from Settings > Plan.",
+      "internalNote": "Customer reported price syncing issues for newer products. Account data shows products_in_monitoring at 208 exceeding the plan_product_limit of 200, resulting in paused monitoring for 8 products. Advised the customer to remove products or upgrade via Settings > Plan."
     },
     {
       "ticket_id": "T037",
@@ -5817,8 +5817,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) issue, it is with our team, we will update you.",
-      "internalNote": "Customer experiencing Import failed (500) error while the store is connected and under plan limits. Routed as a platform bug."
+      "draftReply": "We are aware of the Import failed (500) error occurring when trying to import products today. This is a technical issue on our side, and our team is currently looking into it. We will keep you updated as soon as there is more information.",
+      "internalNote": "Customer reported Import failed (500) error during product imports. Account data shows store is connected and under plan limit. Handled as a platform bug."
     },
     {
       "ticket_id": "T036",
@@ -5846,8 +5846,8 @@
       "reconnectAttemptsExhausted": false,
       "isVague": false,
       "language": "en",
-      "draftReply": "We see the Unexpected error (500) occurring, which is a technical issue on our side. Our team is working on it, and we will update you as soon as possible.",
-      "internalNote": "Customer reported unexpected error (500) during import. Store connected, plan limit respected, variant count normal."
+      "draftReply": "We are aware of the Unexpected error (500) occurring during imports and our team is actively investigating this technical issue. We will update you as soon as it is resolved.",
+      "internalNote": "Customer reported unexpected error 500 on import while connected and under plan limit."
     }
   ]
 }

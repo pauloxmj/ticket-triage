@@ -27,4 +27,4 @@
 - **Owner accuracy:** 20/20 (100.0%).
 - **Combined accuracy:** 20/20 (100.0%).
 - **Differences vs. lead_labels.csv:** None (0 mismatches on classification or action owner).
-- **200-ticket run:** gemini-3.5-flash-lite; 359,381 input tokens; 27,055 output tokens; actual spend $0.0000 (paid-tier equivalents: $0.1755 on Gemini 3.5 Flash-Lite or $0.0495 on Claude Haiku 5.5).
+- **200-ticket run:** gemini-3.5-flash-lite; 367,786 input tokens; 25,247 output tokens; actual spend $0.0000 (paid-tier equivalents: $0.1735 on Gemini 3.5 Flash-Lite or $0.0494 on Claude Haiku 5.5).

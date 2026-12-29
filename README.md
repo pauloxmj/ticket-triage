@@ -49,11 +49,11 @@ Use `pnpm eval -- --in /tmp/claude.json --out /tmp/claude-eval.md` (or the match
 
 ## Results and cost
 
-The saved 200-ticket run used `gemini-3.5-flash-lite`: 276,781 input tokens, 26,772 output tokens, and $0.0000 spend on the free tier. It matched `lead_labels.csv` on 20/20 (100%) issue types, owners, and combined results. The saved output has zero secret or email leaks.
+The saved 200-ticket run used `gemini-3.5-flash-lite`: 367,786 input tokens, 25,247 output tokens, and $0.0000 spend on the free tier. It matched `lead_labels.csv` on 20/20 (100%) issue types, owners, and combined results. The saved output has zero secret or email leaks.
 
-I reviewed the generated drafts. Classifications were right, including all issues in T152 and the self-serve card-upgrade cases T011/T173. A few wording slips remained: T059 showed raw field names, T173 said "chat" instead of ticket, and T076/T192 had small typos. Those are why a person still needs to review drafts.
+I reviewed the generated drafts across prompt iterations. Earlier runs had a few wording and policy slips (such as T041 misstating the 100-variant limit, T059 exposing internal field names, T173 saying "chat" and briefly trying to route to Billing, and small typos in T076/T192), which were fixed by tightening the prompt checklist. Only minor phrasing nits remain (e.g. T029 echoing "You asked about the variant limit" and T117 omitting the exact variant count in German), which is why a person still needs to review drafts before sending.
 
-I recommend Claude Haiku 5.5 at about **$0.0411 per 200 tickets**, or **$3.08/month base / $3.23/month with a 5% buffer** at 500 tickets per day. The detailed math and practical alternatives are in [Part 1](docs/plan-and-cost.md).
+I recommend Claude Haiku 5.5 at about **$0.0494 per 200 tickets**, or **$3.71/month base / $3.89/month with a 5% buffer** at 500 tickets per day. The detailed math and practical alternatives are in [Part 1](docs/plan-and-cost.md).
 
 ## AI use and verification
 

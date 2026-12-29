@@ -33,6 +33,8 @@ If more than one issue matches, keep all of them in the order of the guide. When
 - **Dev via Human Agent:** a 500 error remains unexplained by account limits or other guide rules. The packet contains the failing action, exact error, earliest observed time, one or two ticket examples, and affected count. The bot does not promise a resolution time.
 - **Billing Team:** the customer asks about charges, refunds, invoices, or a renewal card. Keep payment details out of the reply and route without attempting a Tech fix.
 
+If intent checks are split onto a dedicated decision model in production, borderline or low-confidence classifications (such as ambiguous reconnect counts or unclear billing intent) also escalate straight to a human agent rather than guessing.
+
 ## Must run the same way every time vs. can be flexible
 
 | Rule type | What happens | Why |

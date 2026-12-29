@@ -25,6 +25,8 @@ Read & check CSV -> Scrub secrets & phones -> Check account facts in code
 
 Code owns the black-and-white account checks: connection state, supplier errors, variant and plan limits, and unexplained 500s. AI handles language, billing intent, repeated reconnects described in text, and reply writing. Code combines those text findings with account facts and owns the final issue labels, owner, and guide lines.
 
+As a next step in production, we could split the AI step so a dedicated decision/classification model handles the four structured text judgments (billing intent, repeated reconnects, vague messages, and language) with calibrated confidence scores, while the generative model only drafts replies. That keeps routing decisions isolated from reply wording, lets low-confidence judgments escalate to a human agent instead of guessing, and can also run fast yes/no QA checks over generated drafts (such as catching raw field names or policy slips) without adding output-token cost.
+
 | Table | Key | Main fields and purpose |
 |---|---|---|
 | `users` | `user_id` | Name, email, role (`lead`, `agent`, `admin`), active status; supports server-side access checks. |
@@ -44,7 +46,7 @@ In production, we would only save the scrubbed message, never raw customer text 
 
 The current run agrees with `data/lead_labels.csv` on **20/20 (100%)** issue types, owners, and combined results. Keep this benchmark in CI, capture agent label corrections and draft edits separately, review 15-20 varied tickets each week, and expand the labeled set toward 100+ confirmed tickets. Version the guide and prompt with each result.
 
-I also reviewed the generated drafts. The classifications were right, multi-issue coverage included all three actions in T152, and the redacted card-upgrade cases T011/T173 got self-serve plan guidance. Wording still needs a person: T059 exposed internal field names, T173 said "chat" instead of ticket, and T076/T192 had small typos.
+I also reviewed the generated drafts across prompt iterations. Classifications were right, multi-issue coverage included all three actions in T152, and the redacted card-upgrade cases T011/T173 got self-serve plan guidance. Earlier prompt runs had wording and policy slips (T041 misstating the 100-variant limit, T059 exposing internal field names, T173 saying "chat", and small typos in T076/T192) that were fixed in the current `v5-hybrid-checklist` prompt. Only minor phrasing nits remain (such as T029 echoing "You asked about the variant limit" and T117 omitting the exact variant count in German), so drafts still stay human-reviewed before sending.
 
 ## Secrets and personal data
 
@@ -56,20 +58,20 @@ In this run, eight tickets had secrets or phone numbers scrubbed (T006/T185 keys
 
 I recommend **Claude Haiku 5.5 (`claude-haiku-5-5`)** at **$0.10 / 1M input tokens** and **$0.50 / 1M output tokens**, checked December 2026 against [Anthropic API pricing](https://claude.com/pricing#api). Code handles the final classification and routing, leaving the model a narrow text and drafting job.
 
-The measured 200-ticket Gemini run used 276,781 input and 26,772 output tokens: **1,383.9 input / 133.9 output per ticket**. At the recommended rates:
+The measured 200-ticket Gemini run used 367,786 input and 25,247 output tokens: **1,838.9 input / 126.2 output per ticket**. At the recommended rates:
 
-- Per ticket: (1,383.9 × $0.10 + 133.9 × $0.50) / 1,000,000 = **$0.000205** base (**$0.000216** with +5%).
-- 200 tickets: **$0.0411**.
-- 500 tickets/day: **$0.1027/day**.
-- 15,000 tickets/month: **$3.08/month base** (**$3.23/month** with +5%); Anthropic Batch API is about **$1.54/month**.
+- Per ticket: (1,838.9 × $0.10 + 126.2 × $0.50) / 1,000,000 = **$0.000247** base (**$0.000259** with +5%).
+- 200 tickets: **$0.0494**.
+- 500 tickets/day: **$0.1235/day**.
+- 15,000 tickets/month: **$3.71/month base** (**$3.89/month** with +5%); Anthropic Batch API is about **$1.85/month**.
 
 | Model at measured volume | Estimated monthly base / +5% |
 |---|---:|
-| Claude Haiku 5.5 (recommended) | **$3.08 / $3.23** |
-| Claude Haiku 4.5 | $30.80 / $32.34 |
-| Claude Sonnet 5.5 | $61.60 / $64.68 |
-| Gemini 3.1 Flash-Lite | about $8.20 base |
+| Claude Haiku 5.5 (recommended) | **$3.71 / $3.89** |
+| Claude Haiku 4.5 | $37.05 / $38.90 |
+| Claude Sonnet 5.5 | $74.10 / $77.81 |
+| Gemini 3.1 Flash-Lite | about $9.74 base |
 
-GPT-5 mini is about $9.21/month base; paid Gemini 3.5 Flash-Lite is about $11.25/month base. A chatbot using roughly 2.5× the tokens would cost about **$7.70/month** on Haiku. Hosting and managed database costs add roughly **$20-$50/month**.
+GPT-5 mini is about $10.68/month base; paid Gemini 3.5 Flash-Lite is about $13.01/month base. A chatbot using roughly 2.5× the tokens would cost about **$9.26/month** on Haiku. Hosting and managed database costs add roughly **$20-$50/month**.
 
 Google AI Studio's free tier ran the synthetic exercise, so measured spend was **$0.0000**. Claude estimates apply Anthropic list prices to Gemini's measured volume; different tokenizers and tool schemas can shift the result by ±10-15%. The Anthropic integration is already built and tested, so switching over just takes an `ANTHROPIC_API_KEY`.
